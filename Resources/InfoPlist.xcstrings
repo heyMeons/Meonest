@@ -1,0 +1,312 @@
+{
+  "sourceLanguage" : "en",
+  "strings" : {
+    "CFBundleDisplayName" : {
+      "comment" : "Application display name across all locales.",
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Meonest"
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Meonest"
+          }
+        },
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Meonest"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Meonest"
+          }
+        },
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Meonest"
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Meonest"
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Meonest"
+          }
+        },
+        "es-419" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Meonest"
+          }
+        },
+        "pt-BR" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Meonest"
+          }
+        },
+        "pt-PT" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Meonest"
+          }
+        },
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Meonest"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Meonest"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Meonest"
+          }
+        },
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Meonest"
+          }
+        },
+        "hi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Meonest"
+          }
+        },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Meonest"
+          }
+        }
+      }
+    },
+    "CFBundleName" : {
+      "comment" : "Application short bundle name, matching CFBundleDisplayName.",
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Meonest"
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Meonest"
+          }
+        },
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Meonest"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Meonest"
+          }
+        },
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Meonest"
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Meonest"
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Meonest"
+          }
+        },
+        "es-419" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Meonest"
+          }
+        },
+        "pt-BR" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Meonest"
+          }
+        },
+        "pt-PT" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Meonest"
+          }
+        },
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Meonest"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Meonest"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Meonest"
+          }
+        },
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Meonest"
+          }
+        },
+        "hi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Meonest"
+          }
+        },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Meonest"
+          }
+        }
+      }
+    },
+    "NSAppleEventsUsageDescription" : {
+      "comment" : "Automation permission description for Finder, Trash, terminal AI session navigation, and system appearance sync.",
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Used to inspect Finder folders and Trash state, jump to active terminal AI sessions, and sync system appearance."
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "用于读取访达文件夹与废纸篓状态、联动终端跳转活跃 AI 会话以及同步系统外观模式。"
+          }
+        },
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "用於讀取 Finder 檔案夾與垃圾桶狀態、聯動終端機跳轉活躍 AI 工作階段，以及同步系統外觀模式。"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Meonestは、Finderのフォルダとゴミ箱の状態を確認し、アクティブなターミナルAIセッションへ移動し、システムの外観モードを同期するためにこれを使用します。"
+          }
+        },
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Meonest verwendet dies, um Finder-Ordner und den Papierkorbstatus zu prüfen, zu aktiven Terminal-KI-Sitzungen zu wechseln und das Erscheinungsbild des Systems zu synchronisieren."
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Meonest utilise cette autorisation pour inspecter les dossiers du Finder et l’état de la corbeille, basculer vers les sessions IA actives du terminal et synchroniser l’apparence du système."
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Meonest usa este permiso para consultar las carpetas del Finder y el estado de la papelera, saltar a sesiones activas de IA en la terminal y sincronizar la apariencia del sistema."
+          }
+        },
+        "es-419" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Meonest usa este permiso para consultar las carpetas del Finder y el estado del basurero, saltar a sesiones activas de IA en la terminal y sincronizar la apariencia del sistema."
+          }
+        },
+        "pt-BR" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "O Meonest usa isto para inspecionar pastas do Finder e o estado do Lixo, alternar para sessões ativas de IA no terminal e sincronizar a aparência do sistema."
+          }
+        },
+        "pt-PT" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "O Meonest utiliza isto para inspecionar pastas do Finder e o estado do Lixo, saltar para sessões ativas de IA no terminal e sincronizar o aspeto do sistema."
+          }
+        },
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Meonest usa questa autorizzazione per ispezionare le cartelle del Finder e lo stato del Cestino, passare alle sessioni IA attive nel terminale e sincronizzare l’aspetto del sistema."
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Meonest는 Finder 폴더 및 휴지통 상태를 확인하고, 활성 터미널 AI 세션으로 이동하며, 시스템 화면 모드를 동기화하는 데 이 권한을 사용합니다."
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Meonest использует это разрешение для проверки папок Finder и состояния Корзины, перехода к активным ИИ-сессиям в терминале и синхронизации оформления системы."
+          }
+        },
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Meonest bunu Finder klasörlerini ve Çöp Sepeti durumunu denetlemek, etkin terminal yapay zekâ oturumlarına geçmek ve sistem görünümünü eşzamanlamak için kullanır."
+          }
+        },
+        "hi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Meonest इस अनुमति का उपयोग Finder फ़ोल्डर और रद्दी की स्थिति जाँचने, सक्रिय टर्मिनल AI सत्रों पर जाने और सिस्टम प्रकटन सिंक करने के लिए करता है।"
+          }
+        },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Meonest sử dụng quyền này để kiểm tra thư mục Finder và trạng thái Thùng rác, chuyển đến các phiên AI đang hoạt động trong terminal và đồng bộ giao diện hệ thống."
+          }
+        }
+      }
+    }
+  },
+  "version" : "1.0"
+}
