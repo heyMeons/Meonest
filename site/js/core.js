@@ -6,6 +6,7 @@
      ======================================================================== */
 
   const MEON_CONFIG = Object.freeze({
+    SITE_URL: 'https://nest.meon.uno',
     GITHUB_REPO: 'https://github.com/heyMeons/Meonest',
     RELEASES_URL: 'https://github.com/heyMeons/Meonest/releases/latest',
     CHANGELOG_URL: 'https://github.com/heyMeons/Meonest/releases',
@@ -245,8 +246,15 @@
     const stickers = Array.from(document.querySelectorAll('.hero-sticker[data-hero-mode]'));
     const rotator = document.getElementById('hero-rotator');
     const stageMount = document.getElementById('hero-stage-mount');
+    const jumpBtn = document.getElementById('hero-jump-btn');
+    const jumpLabel = jumpBtn ? jumpBtn.querySelector('.hero-jump-label') : null;
     const items = rotator ? Array.from(rotator.querySelectorAll('.hero-rotator-item')) : [];
     const modes = ['meonest', 'meonow', 'meonum'];
+    const modeNames = {
+      meonest: 'Meonest',
+      meonow: 'Meonow',
+      meonum: 'Meonum'
+    };
 
     if (!items.length) return;
 
@@ -256,12 +264,18 @@
     let isHovered = false;
     let userPinned = false;
 
-    function syncStickers(mode) {
+    function syncStickersAndJump(mode) {
       stickers.forEach((btn) => {
         const active = btn.dataset.heroMode === mode;
         btn.classList.toggle('is-active', active);
         btn.setAttribute('aria-pressed', String(active));
       });
+      if (jumpBtn && modeNames[mode]) {
+        jumpBtn.setAttribute('href', '#' + mode);
+        if (jumpLabel) {
+          jumpLabel.textContent = '深入了解 ' + modeNames[mode];
+        }
+      }
     }
 
     function setSlide(nextIndex, emitStageEvent) {
@@ -284,7 +298,7 @@
         currentIndex = nextIndex;
       }
 
-      syncStickers(mode);
+      syncStickersAndJump(mode);
 
       if (emitStageEvent) {
         window.dispatchEvent(
@@ -323,11 +337,25 @@
       btn.addEventListener('click', () => {
         const mode = btn.dataset.heroMode;
         const idx = modes.indexOf(mode);
-        if (idx !== -1) {
-          userPinned = true;
-          stopAuto();
-          setSlide(idx, 'hero-icons');
+        if (idx === -1) return;
+
+        const alreadyActive = idx === currentIndex && userPinned;
+        userPinned = true;
+        stopAuto();
+
+        if (alreadyActive) {
+          const target = document.getElementById(mode);
+          if (target) {
+            const top = Math.max(0, Math.round(target.getBoundingClientRect().top + window.scrollY - 88));
+            window.scrollTo({ top, behavior: prefersReduced.matches ? 'instant' : 'smooth' });
+            if (window.location.hash !== '#' + mode) {
+              history.pushState(null, '', '#' + mode);
+            }
+          }
+          return;
         }
+
+        setSlide(idx, 'hero-icons');
       });
     });
 
@@ -384,6 +412,7 @@
       else startAuto();
     });
 
+    syncStickersAndJump(modes[0]);
     startAuto();
   }
 
@@ -427,12 +456,19 @@
 
   function initNavActiveHighlight() {
     const links = Array.from(document.querySelectorAll('.nav-links a[href^="#"]'));
-    if (!links.length) return;
+    const brandIcons = Array.from(document.querySelectorAll('.brand-icon-link[data-brand-target]'));
+    if (!links.length && !brandIcons.length) return;
 
     const linkById = new Map();
     links.forEach((a) => {
       const id = (a.getAttribute('href') || '').slice(1);
       if (id) linkById.set(id, a);
+    });
+
+    const brandById = new Map();
+    brandIcons.forEach((a) => {
+      const id = a.getAttribute('data-brand-target');
+      if (id) brandById.set(id, a);
     });
 
     const sectionIds = ['top', 'meonest', 'meonow', 'meonum', 'architecture', 'questions', 'download'];
@@ -463,6 +499,10 @@
       links.forEach((a) => a.classList.remove('is-current'));
       const matched = linkById.get(activeId);
       if (matched) matched.classList.add('is-current');
+
+      brandIcons.forEach((a) => a.classList.remove('is-current'));
+      const matchedBrand = brandById.get(activeId);
+      if (matchedBrand) matchedBrand.classList.add('is-current');
     }
 
     function scheduleSpy() {

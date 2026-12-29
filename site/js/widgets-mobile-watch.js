@@ -30,23 +30,23 @@
   var MEONOW_TILES_META = [
     {
       index: 0,
-      title: '零开流轻工作台',
-      summary: '80% 的离席动作不拉视频流，原位完成 WOL 唤醒、虚拟屏热切、锁屏与 AI 态势感知。'
+      title: '不开画面也能干活',
+      summary: '离开工位后的大部分小事不用拉视频流，直接唤醒 Mac、切屏、锁屏，顺手看眼 AI 余量。'
     },
     {
       index: 1,
-      title: '折叠屏五五分屏与磷光点阵触控板',
-      summary: '物理半折避让折痕，按需切换功能排或全触控板；弱网锁定 1080p 清晰底线并原位平稳降帧。'
+      title: '半折当小笔记本用',
+      summary: '折叠屏半折自动避开折痕，划过点阵触控板自带蓝橙拖尾；网差只降帧率，文字锁死 1080p。'
     },
     {
       index: 2,
-      title: '免开流电脑文件直览与真实锁屏直出',
-      summary: '纯数据面检索拉取 Mac 文件；锁屏直推真实系统界面，顶部玻璃胶囊不挡视线不抢焦点。'
+      title: '直接翻文件，锁屏也能看清',
+      summary: '不用开远程桌面也能翻看和下载 Mac 文件；遇到锁屏直接显示真实登录界面，提醒条不挡视线。'
     },
     {
       index: 3,
-      title: '持久化 Agent 容器与双端诚实边界',
-      summary: '内嵌保活登录态的纯净全屏 Agent 入口，并诚实对照 Android 正式版与 iOS 侧载测试版进度。'
+      title: '自带网页 Agent 与双端进度对照',
+      summary: '在 App 里常驻常用网页 Agent 不用反复重登，并如实列出 Android 正式版和 iOS 测试版的差异。'
     }
   ];
 
@@ -158,7 +158,7 @@
       '    <button type="button" class="mw-seg-btn" role="tab" data-wb-tab="online" aria-selected="false">在线工作台</button>' +
       '    <button type="button" class="mw-seg-btn" role="tab" data-wb-tab="approval" aria-selected="false">AI 待审批</button>' +
       '  </div>' +
-      '  <span class="mw-tile-kicker">L1 → L2 → L3 纯数据面</span>' +
+      '  <span class="mw-tile-kicker">不开视频也能控</span>' +
       '</div>' +
       '<div class="mw-phone-wrap">' +
       '  <div class="mw-phone">' +
@@ -184,8 +184,8 @@
       '  </div>' +
       '</div>' +
       '<div class="tile-meta">' +
-      '  <h3>零开流轻工作台</h3>' +
-      '  <p>80% 的离席动作不拉起视频流，在纯数据面原位完成 WOL 唤醒、虚拟屏热切、立即锁屏与 Mac AI 态势感知。</p>' +
+      '  <h3>不开画面也能干活</h3>' +
+      '  <p>离开工位后的大部分小事，不用拉视频画面，直接唤醒 Mac、切虚拟屏、锁屏，顺手看眼 AI 余量。</p>' +
       '</div>';
 
     var tabButtons = article.querySelectorAll('[data-wb-tab]');
@@ -219,11 +219,11 @@
       return (
         '<div class="mw-card mw-card--soft">' +
         '  <div class="mw-card-row">' +
-        '    <span class="mw-card-label">L3 · Mac AI 余量</span>' +
+        '    <span class="mw-card-label">Mac AI 余量</span>' +
         '    <span class="mw-pill ' +
         (isCached ? '' : 'mw-pill--blue') +
         '">' +
-        (isCached ? '离线缓存 · 12分前' : '实读脱敏快照') +
+        (isCached ? '离线缓存 · 12分前' : '同步自本机') +
         '</span>' +
         '  </div>' +
         '  <div class="mw-quota-mini-grid">' +
@@ -246,7 +246,7 @@
       return (
         '<div class="mw-card">' +
         '  <div class="mw-card-row">' +
-        '    <span class="mw-card-label">L2 · 免开流快控与快传</span>' +
+        '    <span class="mw-card-label">免开画面快控</span>' +
         '    <span class="mw-pill">零视频流</span>' +
         '  </div>' +
         '  <div class="mw-ctrl-grid">' +
@@ -304,7 +304,7 @@
         bodyEl.innerHTML =
           '<div class="mw-card">' +
           '  <div class="mw-wol-title"><span class="mw-dot mw-dot--orange"></span><span>电脑已离线 · WOL 就绪</span></div>' +
-          '  <p class="mw-card-sub">原位并发局域网魔术包与自建中转签名跨网唤醒，上线后自动静默刷新态势。</p>' +
+          '  <p class="mw-card-sub">同时发局域网唤醒包与自建中转跨网唤醒，Mac 上线后自动刷新状态。</p>' +
           '  <button type="button" class="mw-btn-orange" data-wb-wake ' +
           (state.waking ? 'disabled' : '') +
           '>' +
@@ -325,10 +325,10 @@
           '  </div>' +
           '</div>' +
           '<div class="mw-card mw-card--soft">' +
-          '  <div class="mw-card-row"><span class="mw-card-label">L2 · 免开流快传与快控</span><span class="mw-pill">唤醒后可用</span></div>' +
+          '  <div class="mw-card-row"><span class="mw-card-label">免开画面快控</span><span class="mw-pill">唤醒后可用</span></div>' +
           '  <div class="mw-disabled-strip">' +
-          '    <div class="mw-disabled-pill">虚拟屏方向热切</div>' +
-          '    <div class="mw-disabled-pill">文件直传与锁屏</div>' +
+          '    <div class="mw-disabled-pill">切换虚拟屏方向</div>' +
+          '    <div class="mw-disabled-pill">直传文件与锁屏</div>' +
           '  </div>' +
           '</div>' +
           renderQuotaCard(true);
@@ -340,10 +340,10 @@
         bodyEl.innerHTML =
           '<div class="mw-card">' +
           '  <div class="mw-card-row">' +
-          '    <span class="mw-card-label">L1 · 局域网直连 · 2ms</span>' +
+          '    <span class="mw-card-label">局域网直连 · 2ms</span>' +
           '    <span class="mw-pill mw-pill--blue">零视频流</span>' +
           '  </div>' +
-          '  <button type="button" class="mw-btn-blue-soft" data-wb-cmd="fullscreen">按需进入 1080p 全屏桌面</button>' +
+          '  <button type="button" class="mw-btn-blue-soft" data-wb-cmd="fullscreen">需要时再进 1080p 全屏桌面</button>' +
           '</div>' +
           renderQuickControlCard(false) +
           renderQuotaCard(false);
@@ -365,10 +365,10 @@
         bodyEl.innerHTML =
           '<div class="mw-card">' +
           '  <div class="mw-card-row">' +
-          '    <span class="mw-card-label">L1 · 局域网直连 · 2ms</span>' +
+          '    <span class="mw-card-label">局域网直连 · 2ms</span>' +
           '    <span class="mw-pill mw-pill--blue">零视频流</span>' +
           '  </div>' +
-          '  <button type="button" class="mw-btn-blue-soft" data-wb-cmd="fullscreen">按需进入 1080p 全屏桌面</button>' +
+          '  <button type="button" class="mw-btn-blue-soft" data-wb-cmd="fullscreen">需要时再进 1080p 全屏桌面</button>' +
           '</div>' +
           alertHtml +
           renderQuickControlCard(true) +
@@ -404,7 +404,7 @@
         setTimeout(function () {
           state.wakeStep = 3;
           state.wakeProgress = 100;
-          setReceipt('3/3 Mac 已上线 · 正在同步脱敏态势…', 'green', true);
+          setReceipt('3/3 Mac 已上线，正在同步最新余量…', 'green', true);
           renderBody();
         }, t2)
       );
@@ -415,7 +415,7 @@
           state.wakeStep = 0;
           state.wakeProgress = 0;
           state.mode = 'online';
-          setReceipt('唤醒完成 · 已切换至零开流在线工作台（2ms）', 'green', true);
+          setReceipt('唤醒完成，已连上局域网（2ms，未开画面）', 'green', true);
           renderBody();
         }, t3)
       );
@@ -430,12 +430,12 @@
         state.wakeProgress = 0;
         state.mode = tabBtn.getAttribute('data-wb-tab');
         if (state.mode === 'offline') {
-          setReceipt('已学习 2 组物理网卡 MAC · 点击亮橙按钮体验原位唤醒', 'muted', false);
+          setReceipt('已记下 2 组网卡 MAC · 点亮橙按钮试试唤醒', 'muted', false);
         } else if (state.mode === 'online') {
-          setReceipt('局域网直连已就绪 · 点击任意快控立即下发免开流指令', 'green', false);
+          setReceipt('局域网直连就绪 · 点下面按钮试试不开画面控 Mac', 'green', false);
         } else {
           state.approvalResolved = false;
-          setReceipt('检测到 1 条高优审批告警 · 点击暖橙告警条可直达待批项', 'orange', false);
+          setReceipt('有 1 条待确认任务 · 点暖橙提醒条直接查看', 'orange', false);
         }
         renderBody();
         return;
@@ -464,20 +464,20 @@
         if (cmd === 'landscape' || cmd === 'portrait' || cmd === 'reset') {
           state.displayDir = cmd;
           var labelMap = {
-            landscape: 'Mac 虚拟屏已原位热切为横屏（免开流 · 14ms）',
-            portrait: 'Mac 虚拟屏已原位热切为竖屏（免开流 · 12ms）',
-            reset: 'Mac 虚拟屏已还原默认显示器配置（免开流 · 15ms）'
+            landscape: 'Mac 虚拟屏已切为横屏（14ms，未开画面）',
+            portrait: 'Mac 虚拟屏已切为竖屏（12ms，未开画面）',
+            reset: 'Mac 显示器已还原默认设置（15ms）'
           };
           setReceipt(labelMap[cmd], 'blue', true);
           renderBody();
         } else if (cmd === 'lock') {
-          setReceipt('已下发锁屏指令 · Mac 已立即进入锁屏（免开流）', 'orange', true);
+          setReceipt('已锁屏，Mac 屏幕已安全锁上（未开画面）', 'orange', true);
         } else if (cmd === 'sendfile') {
-          setReceipt('已通过免开流通道发送附件至 Mac 下载目录', 'green', true);
+          setReceipt('文件已直接发到 Mac 的下载目录', 'green', true);
         } else if (cmd === 'clipboard') {
-          setReceipt('已将手机剪贴板内容同步写入 Mac 剪贴板', 'blue', true);
+          setReceipt('手机剪贴板内容已同步到 Mac', 'blue', true);
         } else if (cmd === 'fullscreen') {
-          setReceipt('日常微操留在本页即可，重度编辑时再一键进入 1080p 全屏', 'blue', true);
+          setReceipt('平常小事留在这里办就行，重活再进 1080p 全屏', 'blue', true);
         }
       }
     });
@@ -498,21 +498,21 @@
         fps: '60',
         btn: '1080p · 60fps',
         dot: 'blue',
-        text: '局域网满帧 · 锁定 1080p 清晰底线 · 60 fps 零排队控制流',
+        text: '局域网满帧 · 锁死 1080p 清晰度，60 fps 流畅操控',
         badge: '1080p · 60fps'
       },
       {
         fps: '30',
         btn: '1080p · 30fps',
         dot: 'orange',
-        text: '弱网原位降帧 · 拒绝降档 720p · 保持 1080p 锐利文字平稳降至 30 fps',
+        text: '网速变慢 · 不降到 720p 糊字，保持 1080p 平稳降到 30 fps',
         badge: '1080p · 30fps'
       },
       {
         fps: '20',
         btn: '1080p · 20fps',
         dot: 'orange',
-        text: '极弱网清晰保底 · 锁定 1080p 短边与 1.5 Mbps 底线 · 原位降帧至 20 fps',
+        text: '极弱网保底 · 代码小字依然锁 1080p 清晰，只把帧率降到 20 fps',
         badge: '1080p · 20fps'
       }
     ];
@@ -527,7 +527,7 @@
       '    <button type="button" class="mw-seg-btn" role="tab" data-fold-mode="fn" aria-selected="false">F1–F12 功能排</button>' +
       '    <button type="button" class="mw-seg-btn" role="tab" data-fold-mode="trackpad" aria-selected="false">全触控板</button>' +
       '  </div>' +
-      '  <button type="button" class="mw-fps-btn" data-fps-cycle data-tier="60" title="点击体验弱网原位降帧（保持 1080p 清晰底线）">' +
+      '  <button type="button" class="mw-fps-btn" data-fps-cycle data-tier="60" title="点按看看网差时怎样保住 1080p 清晰度">' +
       '    <span class="mw-dot mw-dot--blue" data-fps-dot></span>' +
       '    <span data-fps-label>1080p · 60fps</span>' +
       '  </button>' +
@@ -550,7 +550,7 @@
       '    </div>' +
       '    <div class="mw-pad-shell" data-pad-shell>' +
       '      <canvas class="mw-pad-canvas" data-pad-canvas aria-label="笛卡尔点阵磷光触控板，划过体验差速流星拖尾"></canvas>' +
-      '      <span class="mw-pad-hint" data-pad-hint>划过点阵触控板，体验磷光流星拖尾</span>' +
+      '      <span class="mw-pad-hint" data-pad-hint>在点阵上划一划，看蓝橙流星拖尾</span>' +
       '      <div class="mw-pad-wheel" data-pad-wheel aria-label="竖向快捷滚轮条">' +
       '        <span class="mw-pad-wheel-thumb" data-pad-wheel-thumb></span>' +
       '      </div>' +
@@ -564,8 +564,8 @@
       '  </div>' +
       '</div>' +
       '<div class="tile-meta">' +
-      '  <h3>折叠屏五五分屏 × 磷光点阵触控板</h3>' +
-      '  <p>物理半折避让折痕谷底，手指划过点阵呈钴蓝至暖橙差速流星余晖，同时右侧滚轮自动贴边隐匿；弱网锁 1080p 仅平稳降帧。</p>' +
+      '  <h3>半折当小笔记本用</h3>' +
+      '  <p>折叠屏半折后键盘自动避开折痕，划过点阵自带蓝橙流星拖尾，右侧滚轮会自动让路；网差时只降帧率，文字始终锁死 1080p。</p>' +
       '</div>';
 
     var modeBtns = article.querySelectorAll('[data-fold-mode]');
@@ -650,9 +650,9 @@
       });
       renderTopbar();
       if (mode === 'trackpad') {
-        renderFpsStatus('全触控板模式 · 键盘平滑收起，释放完整点阵触控面积');
+        renderFpsStatus('全触控板模式 · 键盘收起，整块点阵都是触控板');
       } else if (mode === 'fn') {
-        renderFpsStatus('功能排模式 · 工具栏向左收起，原位露出 F1–F12 键帽');
+        renderFpsStatus('功能键模式 · 顶栏向左收起，直接露出 F1–F12 键帽');
       } else {
         renderFpsStatus();
       }
@@ -1003,7 +1003,7 @@
         setTimeout(function () {
           keyBtn.classList.remove('is-hit');
         }, 160);
-        renderFpsStatus('高优控制流已发送按键 · ' + keyName);
+        renderFpsStatus('已发送按键 · ' + keyName);
         return;
       }
 
@@ -1094,7 +1094,7 @@
     var searchQuery = '';
     var pulledMap = {}; // id -> 'idle' | 'loading' | 'done'
     var pullProgressMap = {}; // id -> 0..100
-    var filesNotice = '复用机主文件通道，无需开启远程视频流';
+    var filesNotice = '不用开远程视频画面，直接翻看和下载 Mac 文件';
 
     // Lockscreen state
     var pinCount = 0;
@@ -1126,7 +1126,7 @@
       '    </div>' +
       '    <div class="mw-file-list" data-file-list></div>' +
       '    <div class="mw-files-foot" aria-live="polite">' +
-      '      <span data-files-notice>复用机主文件通道，无需开启远程视频流</span>' +
+      '      <span data-files-notice>不用开远程视频画面，直接翻看和下载 Mac 文件</span>' +
       '      <span data-files-count>4 项</span>' +
       '    </div>' +
       '  </div>' +
@@ -1157,8 +1157,8 @@
       '    <div class="mw-unlocked-view" data-lock-unlocked hidden>' +
       '      <div class="mw-unlocked-window">' +
       '        <div class="mw-unlocked-dots"><span></span><span></span><span></span></div>' +
-      '        <div class="mw-unlocked-title"><span class="mw-dot mw-dot--green"></span><span>Mac 已解锁 · 玻璃胶囊自然淡出</span></div>' +
-      '        <p class="mw-unlocked-desc">整个输密过程提示胶囊零焦点抢占、完全不遮挡密码栏，解锁后自动切入 1080p 真实桌面。</p>' +
+      '        <div class="mw-unlocked-title"><span class="mw-dot mw-dot--green"></span><span>Mac 已解锁 · 顶部提醒自然淡出</span></div>' +
+      '        <p class="mw-unlocked-desc">整个输密码的过程里，顶部玻璃提醒不抢键盘焦点，也不挡输入框，解锁后直接进入 1080p 桌面。</p>' +
       '      </div>' +
       '      <button type="button" class="mw-relock-btn" data-lock-reset>重新锁屏</button>' +
       '    </div>' +
@@ -1173,8 +1173,8 @@
       '  </div>' +
       '</div>' +
       '<div class="tile-meta">' +
-      '  <h3>免开流电脑文件直览与真实锁屏直出</h3>' +
-      '  <p>找文件不必打开远程桌面缩放窗口；遇到 Mac 锁屏直接推流真实系统登录界面，液态玻璃提醒轻悬顶部，零弹窗干扰。</p>' +
+      '  <h3>直接翻文件，锁屏也能看清</h3>' +
+      '  <p>找 Mac 文件不用开远程桌面缩放找窗口；遇到锁屏直接显示真实登录界面，顶部轻提醒不挡视线，也不弹打断框。</p>' +
       '</div>';
 
     var t3Tabs = article.querySelectorAll('[data-t3-tab]');
@@ -1435,19 +1435,19 @@
 
     var PARITY_ITEMS = [
       {
-        title: '零开流轻工作台（原位 WOL / Mac 快控 / AI 态势）',
+        title: '不用开画面的轻工作台（唤醒 / 切屏锁屏 / AI 余量）',
         android: '完整支持',
         ios: '尚未同步（当前仍为视频预览式设备页）',
         iosPending: true
       },
       {
-        title: '免开流电脑文件直览与应用内 Agent 容器',
+        title: '直接翻看 Mac 文件与内置 Agent 入口',
         android: '完整支持',
         ios: '尚未同步',
         iosPending: true
       },
       {
-        title: '折叠屏半折笔记本态、合并键盘球与双模语音',
+        title: '折叠屏半折键盘、合并键盘球与双模语音',
         android: '完整支持',
         ios: '不适用或尚未同步',
         iosPending: true
@@ -1459,8 +1459,8 @@
         iosPending: false
       },
       {
-        title: '分发安装方式与退后台保活行为',
-        android: '独立 APK 直接安装与端内推送收包更新',
+        title: '安装方式与退回后台的表现',
+        android: '独立 APK 直接安装与端内推送更新',
         ios: '自签侧载安装（退后台约 30 秒挂起，3 分钟内可恢复）',
         iosPending: true
       }
@@ -1470,18 +1470,18 @@
 
     article.innerHTML =
       '<div class="mw-tile-head">' +
-      '  <span class="mw-tile-kicker">应用内 Agent 容器 · 双端进度透明</span>' +
+      '  <span class="mw-tile-kicker">内置网页 Agent · 双端进度透明</span>' +
       '  <button type="button" class="mw-seg-btn is-active" data-pure-toggle aria-pressed="false">体验纯净全屏</button>' +
       '</div>' +
       '<div class="mw-agent-box">' +
       '  <div class="mw-agent-tracks">' +
       '    <div class="mw-agent-track">' +
-      '      <div class="mw-agent-track-head"><span class="mw-dot mw-dot--blue"></span><span>双阶段登录态持久化</span></div>' +
-      '      <p>首次登录后长期保活，避免系统浏览器反复掉线重登；支持 WebRTC、语音权限、文件上传与会话钉回首页。</p>' +
+      '      <div class="mw-agent-track-head"><span class="mw-dot mw-dot--blue"></span><span>登录一次长期保活</span></div>' +
+      '      <p>首次登录后记住状态，告别手机浏览器动不动掉线重登；语音、传文件和把会话钉回首页全都支持。</p>' +
       '    </div>' +
       '    <div class="mw-agent-track">' +
-      '      <div class="mw-agent-track-head"><span class="mw-dot mw-dot--orange"></span><span>一键纯净全屏</span></div>' +
-      '      <p>隐藏顶栏、地址栏与底部手势条释放全部视野，无悬浮遮挡退出钮，一次边缘侧滑返回即退出。</p>' +
+      '      <div class="mw-agent-track-head"><span class="mw-dot mw-dot--orange"></span><span>一键进入纯净全屏</span></div>' +
+      '      <p>藏掉顶栏、地址栏和底部手势条，整块屏幕只留对话；没有碍眼的悬浮退出钮，从侧边一划就退回。</p>' +
       '    </div>' +
       '  </div>' +
       '  <div class="mw-pure-preview" data-pure-preview>' +
@@ -1517,8 +1517,8 @@
       }).join('') +
       '</div>' +
       '<div class="tile-meta">' +
-      '  <h3>持久化 Agent 容器与双端诚实边界</h3>' +
-      '  <p>Android 正式版与 iOS 侧载测试版共用同一套 Rust 加密传输内核，上层轻工作台进度在此如实列明。</p>' +
+      '  <h3>自带网页 Agent 与双端进度对照</h3>' +
+      '  <p>Android 正式版和 iOS 侧载测试版共用同一套 Rust 加密内核，上层界面的当前差异在此如实列明。</p>' +
       '</div>';
 
     var pureBtn = article.querySelector('[data-pure-toggle]');
@@ -1658,12 +1658,12 @@
       '  </button>' +
       '</div>' +
       '<div class="mw-watch-loop-status" data-w-loop-status data-phase="0" aria-live="polite">' +
-      '  抬腕 0ms 读缓存 · 点按「按需直拉」演练断连闭环' +
+      '  抬腕瞄一眼，点按「按需直拉」看一次完整同步' +
       '</div>' +
       '<div class="mw-watch-principles">' +
-      '  <span><i class="mw-dot mw-dot--blue"></i>零凭据落腕</span>' +
-      '  <span><i class="mw-dot mw-dot--orange"></i>按需直拉脱敏快照</span>' +
-      '  <span><i class="mw-dot mw-dot--green"></i>拉完即断 · 0 后台耗电</span>' +
+      '  <span><i class="mw-dot mw-dot--blue"></i>不存密码</span>' +
+      '  <span><i class="mw-dot mw-dot--orange"></i>用完即断</span>' +
+      '  <span><i class="mw-dot mw-dot--green"></i>零后台耗电</span>' +
       '</div>';
 
     var chassis = root.querySelector('[data-watch-chassis]');
@@ -1733,24 +1733,24 @@
       // Phase 1: Temporary E2EE handshake
       chassis.setAttribute('data-pull-phase', '1');
       loopStatus.setAttribute('data-phase', '1');
-      loopStatus.textContent = '① 临时建链（E2EE）· 向本机只读通道握手';
+      loopStatus.textContent = '① 临时加密连上 Mac · 准备读取只读余量';
       cardDot.className = 'mw-dot mw-dot--blue';
-      freshnessEl.textContent = '正在建链（E2EE）…';
+      freshnessEl.textContent = '正在加密连上 Mac…';
 
       var t1 = isReducedMotion() ? 240 : 680;
       var t2 = isReducedMotion() ? 520 : 1420;
       var t3 = isReducedMotion() ? 900 : 2500;
 
-      // Phase 2: Pull sanitized snapshot
+      // Phase 2: Pull read-only snapshot
       pullTimers.push(
         setTimeout(function () {
           chassis.setAttribute('data-pull-phase', '2');
           loopStatus.setAttribute('data-phase', '2');
-          loopStatus.textContent = '② 拉取脱敏快照 · 仅读取单文件余量与任务摘要';
+          loopStatus.textContent = '② 拉取最新只读余量 · 不含任何密码和登录信息';
           cardDot.className = 'mw-dot mw-dot--orange';
           snapIdx = (snapIdx + 1) % SNAPSHOTS.length;
           applySnapshot(SNAPSHOTS[snapIdx]);
-          freshnessEl.textContent = '已拉取脱敏快照';
+          freshnessEl.textContent = '已同步最新余量';
         }, t1)
       );
 
@@ -1759,11 +1759,11 @@
         setTimeout(function () {
           chassis.setAttribute('data-pull-phase', '3');
           loopStatus.setAttribute('data-phase', '3');
-          loopStatus.textContent = '③ 立即断连释放 · 0 后台耗电';
+          loopStatus.textContent = '③ 立刻断开连接 · 零后台耗电';
           cardDot.className = 'mw-dot mw-dot--green';
           freshnessEl.textContent = SNAPSHOTS[snapIdx].freshness;
           pullBtn.classList.remove('is-pulling');
-          pullLabel.textContent = '已断连归静';
+          pullLabel.textContent = '已断开';
         }, t2)
       );
 
@@ -1775,7 +1775,7 @@
           pullLabel.textContent = '按需直拉';
           chassis.setAttribute('data-pull-phase', '0');
           loopStatus.setAttribute('data-phase', '0');
-          loopStatus.textContent = '通道已释放归静 · 再次点击可重演按需直拉三阶段闭环';
+          loopStatus.textContent = '连接已断开，再次点击可重新同步一次';
         }, t3)
       );
     }
@@ -1817,14 +1817,14 @@
     var activeFilter = 'all'; // 'all' | 'stream' | 'files' | 'watch'
 
     root.innerHTML =
-      '<div class="mw-bridge-filters" role="group" aria-label="三端桥梁通道筛选">' +
-      '  <button type="button" class="mw-filter-btn" data-bridge-filter="all" aria-pressed="true">全链路</button>' +
-      '  <button type="button" class="mw-filter-btn" data-bridge-filter="stream" aria-pressed="false"><span class="mw-dot mw-dot--blue"></span><span>桌面全流 &amp; 语音</span></button>' +
-      '  <button type="button" class="mw-filter-btn" data-bridge-filter="files" aria-pressed="false"><span class="mw-dot" style="background:#5c9bff"></span><span>免开流文件 &amp; 轻控</span></button>' +
-      '  <button type="button" class="mw-filter-btn" data-bridge-filter="watch" aria-pressed="false"><span class="mw-dot mw-dot--orange"></span><span>腕上脱敏快照</span></button>' +
+      '<div class="mw-bridge-filters" role="group" aria-label="三端连接通道筛选">' +
+      '  <button type="button" class="mw-filter-btn" data-bridge-filter="all" aria-pressed="true">全部通道</button>' +
+      '  <button type="button" class="mw-filter-btn" data-bridge-filter="stream" aria-pressed="false"><span class="mw-dot mw-dot--blue"></span><span>桌面画面 &amp; 语音</span></button>' +
+      '  <button type="button" class="mw-filter-btn" data-bridge-filter="files" aria-pressed="false"><span class="mw-dot" style="background:#5c9bff"></span><span>免开画面传文件</span></button>' +
+      '  <button type="button" class="mw-filter-btn" data-bridge-filter="watch" aria-pressed="false"><span class="mw-dot mw-dot--orange"></span><span>手表只读余量</span></button>' +
       '</div>' +
       '<div class="mw-bridge-svg-wrap">' +
-      '  <svg class="mw-bridge-svg mw-bridge-svg--wide" data-bridge-svg data-focus="all" viewBox="0 0 960 366" role="img" aria-label="Meonest、Meonow 与 Meonum 三端加密连接桥梁拓扑图">' +
+      '  <svg class="mw-bridge-svg mw-bridge-svg--wide" data-bridge-svg data-focus="all" viewBox="0 0 960 366" role="img" aria-label="Meonest、Meonow 与 Meonum 三端加密连线示意图">' +
       '    <defs>' +
       '      <clipPath id="mw-clip-meonow"><rect x="96" y="122" width="64" height="64" rx="16"/></clipPath>' +
       '      <clipPath id="mw-clip-meonest"><rect x="442" y="116" width="76" height="76" rx="19"/></clipPath>' +
@@ -1840,25 +1840,25 @@
       '      </marker>' +
       '    </defs>' +
       '    <!-- Channel 1: Full Desktop Stream & Voice (Meonow <-> Meonest, Top Solid Cobalt) -->' +
-      '    <g class="mw-svg-channel" data-channel="stream" tabindex="0" role="button" aria-label="聚焦桌面全流与语音通道">' +
+      '    <g class="mw-svg-channel" data-channel="stream" tabindex="0" role="button" aria-label="聚焦桌面画面与语音通道">' +
       '      <path class="mw-svg-path-base mw-svg-path-stream" d="M 182 134 C 252 84, 352 84, 412 132" marker-start="url(#mw-arrow-blue)" marker-end="url(#mw-arrow-blue)"/>' +
       '      <rect class="mw-svg-pill-bg" x="210" y="38" width="180" height="42" rx="21"/>' +
-      '      <text class="mw-svg-pill-text" x="300" y="57" text-anchor="middle">桌面全流 &amp; 语音</text>' +
-      '      <text class="mw-svg-pill-sub" x="300" y="72" text-anchor="middle">1080p 清晰底线 · 低延迟硬编</text>' +
+      '      <text class="mw-svg-pill-text" x="300" y="57" text-anchor="middle">桌面画面 &amp; 语音</text>' +
+      '      <text class="mw-svg-pill-sub" x="300" y="72" text-anchor="middle">锁死 1080p 清晰度 · 硬编低延迟</text>' +
       '    </g>' +
       '    <!-- Channel 2: Zero-Stream Files & Quick Controls (Meonow <-> Meonest, Bottom Soft-Blue Dashed) -->' +
-      '    <g class="mw-svg-channel" data-channel="files" tabindex="0" role="button" aria-label="聚焦免开流文件与轻控通道">' +
+      '    <g class="mw-svg-channel" data-channel="files" tabindex="0" role="button" aria-label="聚焦免开画面传文件与快控通道">' +
       '      <path class="mw-svg-path-base mw-svg-path-files mw-svg-flow-files" d="M 182 174 C 252 224, 352 224, 412 176" marker-start="url(#mw-arrow-sky)" marker-end="url(#mw-arrow-sky)"/>' +
       '      <rect class="mw-svg-pill-bg" x="206" y="232" width="188" height="42" rx="21"/>' +
-      '      <text class="mw-svg-pill-text" x="300" y="251" text-anchor="middle">rc/files/1 免开流与快控</text>' +
-      '      <text class="mw-svg-pill-sub" x="300" y="266" text-anchor="middle">直览文件 · 虚拟屏热切 · 锁屏</text>' +
+      '      <text class="mw-svg-pill-text" x="300" y="251" text-anchor="middle">rc/files/1 免开画面</text>' +
+      '      <text class="mw-svg-pill-sub" x="300" y="266" text-anchor="middle">翻文件 · 切屏 · 锁屏</text>' +
       '    </g>' +
-      '    <!-- Channel 3: Watch Sanitized Snapshot (Meonest -> Meonum, Light Warm Orange Dashed) -->' +
-      '    <g class="mw-svg-channel" data-channel="watch" tabindex="0" role="button" aria-label="聚焦腕上脱敏快照通道">' +
+      '    <!-- Channel 3: Watch Read-Only Quota (Meonest -> Meonum, Light Warm Orange Dashed) -->' +
+      '    <g class="mw-svg-channel" data-channel="watch" tabindex="0" role="button" aria-label="聚焦手表只读余量通道">' +
       '      <path class="mw-svg-path-base mw-svg-path-watch mw-svg-flow-watch" d="M 548 154 C 620 116, 702 116, 776 154" marker-end="url(#mw-arrow-orange)"/>' +
       '      <rect class="mw-svg-pill-bg" x="560" y="72" width="204" height="42" rx="21"/>' +
-      '      <text class="mw-svg-pill-text" x="662" y="91" text-anchor="middle">watch-quota: 只读脱敏</text>' +
-      '      <text class="mw-svg-pill-sub" x="662" y="106" text-anchor="middle">单文件放行 · 拉完即断</text>' +
+      '      <text class="mw-svg-pill-text" x="662" y="91" text-anchor="middle">watch-quota: 只读余量</text>' +
+      '      <text class="mw-svg-pill-sub" x="662" y="106" text-anchor="middle">只读单文件 · 用完即断</text>' +
       '    </g>' +
       '    <!-- Left Node: Meonow -->' +
       '    <g class="mw-svg-node" data-node="meonow">' +
@@ -1867,27 +1867,27 @@
       '      <text class="mw-svg-node-title" x="128" y="230" text-anchor="middle">Meonow</text>' +
       '      <text class="mw-svg-node-sub" x="128" y="248" text-anchor="middle">Android v1.3.32 · iOS 0.6.0</text>' +
       '    </g>' +
-      '    <!-- Center Heavy Anchor Node: Meonest -->' +
+      '    <!-- Center Mac Host Node: Meonest -->' +
       '    <g class="mw-svg-node" data-node="meonest">' +
       '      <circle class="mw-svg-anchor-halo" cx="480" cy="154" r="68"/>' +
       '      <circle class="mw-svg-node-card" cx="480" cy="154" r="58"/>' +
       '      <circle class="mw-svg-anchor-ring" cx="480" cy="154" r="58"/>' +
       '      <image href="assets/icon-meonest.webp" x="442" y="116" width="76" height="76" clip-path="url(#mw-clip-meonest)"/>' +
       '      <text class="mw-svg-node-title" x="480" y="246" text-anchor="middle">Meonest · macOS v1.0.0</text>' +
-      '      <rect class="mw-svg-anchor-badge-bg" x="394" y="258" width="172" height="26" rx="13"/>' +
-      '      <text class="mw-svg-anchor-badge-text" x="480" y="275" text-anchor="middle">凭据与账本 100% 留本机</text>' +
+      '      <rect class="mw-svg-anchor-badge-bg" x="378" y="258" width="204" height="26" rx="13"/>' +
+      '      <text class="mw-svg-anchor-badge-text" x="480" y="275" text-anchor="middle">数据和密码都留在你的 Mac 上</text>' +
       '    </g>' +
       '    <!-- Right Node: Meonum -->' +
       '    <g class="mw-svg-node" data-node="meonum">' +
       '      <circle class="mw-svg-node-card" cx="832" cy="154" r="52"/>' +
       '      <image href="assets/icon-meonum.webp" x="800" y="122" width="64" height="64" clip-path="url(#mw-clip-meonum)"/>' +
       '      <text class="mw-svg-node-title" x="832" y="230" text-anchor="middle">Meonum</text>' +
-      '      <text class="mw-svg-node-sub" x="832" y="248" text-anchor="middle">Watch v1.1.3 · 腕上读数</text>' +
+      '      <text class="mw-svg-node-sub" x="832" y="248" text-anchor="middle">Watch v1.1.3 · 手表端</text>' +
       '    </g>' +
       '    <text class="mw-svg-footer-note" x="480" y="342" text-anchor="middle">全程端到端加密 · 局域网直连 → IPv6 直连 → 自建私有中转</text>' +
       '  </svg>' +
-      '  <!-- Mobile Vertical Bridge SVG (<=640px, crisp large readable labels) -->' +
-      '  <svg class="mw-bridge-svg mw-bridge-svg--tall" data-bridge-svg data-focus="all" viewBox="0 0 360 606" role="img" aria-label="Meonow、Meonest 与 Meonum 竖向三端桥梁拓扑图">' +
+      '  <!-- Mobile Vertical SVG (<=640px, crisp large readable labels) -->' +
+      '  <svg class="mw-bridge-svg mw-bridge-svg--tall" data-bridge-svg data-focus="all" viewBox="0 0 360 606" role="img" aria-label="Meonow、Meonest 与 Meonum 竖向三端连线示意图">' +
       '    <defs>' +
       '      <clipPath id="mw-mclip-meonow"><rect x="154" y="24" width="52" height="52" rx="13"/></clipPath>' +
       '      <clipPath id="mw-mclip-meonest"><rect x="148" y="220" width="64" height="64" rx="16"/></clipPath>' +
@@ -1903,25 +1903,25 @@
       '      </marker>' +
       '    </defs>' +
       '    <!-- Vertical Channel 1: Stream & Voice (Left Arc) -->' +
-      '    <g class="mw-svg-channel" data-channel="stream" tabindex="0" role="button" aria-label="聚焦桌面全流与语音通道">' +
+      '    <g class="mw-svg-channel" data-channel="stream" tabindex="0" role="button" aria-label="聚焦桌面画面与语音通道">' +
       '      <path class="mw-svg-path-base mw-svg-path-stream" d="M 136 66 C 58 98, 58 186, 130 226" marker-start="url(#mw-marrow-blue)" marker-end="url(#mw-marrow-blue)"/>' +
       '      <rect class="mw-svg-pill-bg" x="10" y="138" width="152" height="40" rx="20"/>' +
-      '      <text class="mw-svg-pill-text" x="86" y="156" text-anchor="middle">桌面全流 &amp; 语音</text>' +
-      '      <text class="mw-svg-pill-sub" x="86" y="170" text-anchor="middle">1080p 清晰底线</text>' +
+      '      <text class="mw-svg-pill-text" x="86" y="156" text-anchor="middle">桌面画面 &amp; 语音</text>' +
+      '      <text class="mw-svg-pill-sub" x="86" y="170" text-anchor="middle">锁死 1080p 清晰度</text>' +
       '    </g>' +
       '    <!-- Vertical Channel 2: Zero-Stream Files (Right Arc) -->' +
-      '    <g class="mw-svg-channel" data-channel="files" tabindex="0" role="button" aria-label="聚焦免开流文件与轻控通道">' +
+      '    <g class="mw-svg-channel" data-channel="files" tabindex="0" role="button" aria-label="聚焦免开画面传文件与快控通道">' +
       '      <path class="mw-svg-path-base mw-svg-path-files mw-svg-flow-files" d="M 224 66 C 302 98, 302 186, 230 226" marker-start="url(#mw-marrow-sky)" marker-end="url(#mw-marrow-sky)"/>' +
       '      <rect class="mw-svg-pill-bg" x="198" y="138" width="152" height="40" rx="20"/>' +
-      '      <text class="mw-svg-pill-text" x="274" y="156" text-anchor="middle">rc/files/1 免开流</text>' +
-      '      <text class="mw-svg-pill-sub" x="274" y="170" text-anchor="middle">文件直览 · 快控锁屏</text>' +
+      '      <text class="mw-svg-pill-text" x="274" y="156" text-anchor="middle">rc/files/1 免开画面</text>' +
+      '      <text class="mw-svg-pill-sub" x="274" y="170" text-anchor="middle">翻文件 · 切屏 · 锁屏</text>' +
       '    </g>' +
       '    <!-- Vertical Channel 3: Watch Snapshot (Center Down) -->' +
-      '    <g class="mw-svg-channel" data-channel="watch" tabindex="0" role="button" aria-label="聚焦腕上脱敏快照通道">' +
+      '    <g class="mw-svg-channel" data-channel="watch" tabindex="0" role="button" aria-label="聚焦手表只读余量通道">' +
       '      <path class="mw-svg-path-base mw-svg-path-watch mw-svg-flow-watch" d="M 180 362 L 180 444" marker-end="url(#mw-marrow-orange)"/>' +
       '      <rect class="mw-svg-pill-bg" x="78" y="382" width="204" height="40" rx="20"/>' +
-      '      <text class="mw-svg-pill-text" x="180" y="400" text-anchor="middle">watch-quota: 只读脱敏</text>' +
-      '      <text class="mw-svg-pill-sub" x="180" y="414" text-anchor="middle">单文件放行 · 拉完即断</text>' +
+      '      <text class="mw-svg-pill-text" x="180" y="400" text-anchor="middle">watch-quota: 只读余量</text>' +
+      '      <text class="mw-svg-pill-sub" x="180" y="414" text-anchor="middle">只读单文件 · 用完即断</text>' +
       '    </g>' +
       '    <!-- Top Node: Meonow -->' +
       '    <g class="mw-svg-node" data-node="meonow">' +
@@ -1930,47 +1930,47 @@
       '      <text class="mw-svg-node-title" x="180" y="110" text-anchor="middle">Meonow</text>' +
       '      <text class="mw-svg-node-sub" x="180" y="126" text-anchor="middle">Android v1.3.32 · iOS 0.6.0</text>' +
       '    </g>' +
-      '    <!-- Middle Heavy Anchor Node: Meonest -->' +
+      '    <!-- Middle Mac Host Node: Meonest -->' +
       '    <g class="mw-svg-node" data-node="meonest">' +
       '      <circle class="mw-svg-anchor-halo" cx="180" cy="252" r="56"/>' +
       '      <circle class="mw-svg-node-card" cx="180" cy="252" r="48"/>' +
       '      <circle class="mw-svg-anchor-ring" cx="180" cy="252" r="48"/>' +
       '      <image href="assets/icon-meonest.webp" x="148" y="220" width="64" height="64" clip-path="url(#mw-mclip-meonest)"/>' +
       '      <text class="mw-svg-node-title" x="180" y="324" text-anchor="middle">Meonest · macOS v1.0.0</text>' +
-      '      <rect class="mw-svg-anchor-badge-bg" x="94" y="332" width="172" height="22" rx="11"/>' +
-      '      <text class="mw-svg-anchor-badge-text" x="180" y="347" text-anchor="middle">凭据与账本 100% 留本机</text>' +
+      '      <rect class="mw-svg-anchor-badge-bg" x="78" y="332" width="204" height="22" rx="11"/>' +
+      '      <text class="mw-svg-anchor-badge-text" x="180" y="347" text-anchor="middle">数据和密码都留在你的 Mac 上</text>' +
       '    </g>' +
       '    <!-- Bottom Node: Meonum -->' +
       '    <g class="mw-svg-node" data-node="meonum">' +
       '      <circle class="mw-svg-node-card" cx="180" cy="492" r="42"/>' +
       '      <image href="assets/icon-meonum.webp" x="154" y="466" width="52" height="52" clip-path="url(#mw-mclip-meonum)"/>' +
       '      <text class="mw-svg-node-title" x="180" y="552" text-anchor="middle">Meonum</text>' +
-      '      <text class="mw-svg-node-sub" x="180" y="568" text-anchor="middle">Watch v1.1.3 · 腕上读数</text>' +
+      '      <text class="mw-svg-node-sub" x="180" y="568" text-anchor="middle">Watch v1.1.3 · 手表端</text>' +
       '    </g>' +
       '    <text class="mw-svg-footer-note" x="180" y="594" text-anchor="middle">端到端加密 · 局域网 → IPv6 → 自建私有中转</text>' +
       '  </svg>' +
       '</div>' +
       '<div class="mw-bridge-contracts">' +
       '  <div class="mw-contract-col" data-contract="stream" data-channel="stream" tabindex="0" role="button">' +
-      '    <div class="mw-contract-head"><span class="mw-dot mw-dot--blue"></span><h4>桌面全流与语音</h4></div>' +
-      '    <p>全链路端到端加密与硬件编解码驱动，弱网锁定 1080p 清晰底线并原位平稳降帧；语音按住直注本机虚拟麦，松手即时还原。</p>' +
+      '    <div class="mw-contract-head"><span class="mw-dot mw-dot--blue"></span><h4>桌面画面与语音</h4></div>' +
+      '    <p>全程端到端加密并走硬件编解码，网差时拒绝糊成 720p，锁定 1080p 清晰度平稳降帧；按住语音直连 Mac 麦克风，松手立刻还原。</p>' +
       '  </div>' +
       '  <div class="mw-contract-col" data-contract="files" data-channel="files" tabindex="0" role="button">' +
-      '    <div class="mw-contract-head"><span class="mw-dot" style="background:#5c9bff"></span><h4>免开流文件与轻控</h4></div>' +
-      '    <p>复用同一机主加密通道直览本机常用目录、双向传输文件与剪贴板，原位热切虚拟屏方向或立即锁屏；全程不启动视频编解码，也不新增网络端口。</p>' +
+      '    <div class="mw-contract-head"><span class="mw-dot" style="background:#5c9bff"></span><h4>免开画面传文件与快控</h4></div>' +
+      '    <p>走同一条加密通道直接翻 Mac 目录、传文件、同步剪贴板，还能一键切虚拟屏或锁屏；全程不启动视频流，也不用多开端口。</p>' +
       '  </div>' +
       '  <div class="mw-contract-col" data-contract="watch" data-channel="watch" tabindex="0" role="button">' +
-      '    <div class="mw-contract-head"><span class="mw-dot mw-dot--orange"></span><h4>腕上脱敏快照</h4></div>' +
-      '    <p>本机预先剥离密钥、会话登录态与账号标识后生成只读摘要；手表仅在抬腕点刷时临时建链读取单文件，拒绝列举目录，拉完立即断开并零后台耗电。</p>' +
+      '    <div class="mw-contract-head"><span class="mw-dot mw-dot--orange"></span><h4>手表只读余量</h4></div>' +
+      '    <p>Mac 先去掉密码、登录状态和账号信息，只导出一份只读余量文件；手表点刷时临时连上取走，不能翻其他目录，取完立刻断开。</p>' +
       '  </div>' +
       '</div>' +
       '<div class="mw-relay-section">' +
       '  <div class="mw-relay-copy">' +
-      '    <h3 class="mw-relay-title">默认关闭公共中转 · 单容器自建 rc-relay</h3>' +
-      '    <p class="mw-relay-desc">Meonest 与 Meonow 默认设置 <code class="mw-inline-code">public_relays = false</code>，个人桌面画面与文件绝不绕道公共中转节点。双端处于对称网络或需跨网唤醒睡眠 Mac 时，可单容器部署开源 <code class="mw-inline-code">rc-relay</code>（v1.3.3），中转服务无法解密任何端到端加密载荷。</p>' +
+      '    <h3 class="mw-relay-title">默认关闭公共中转 · 一条命令自建 rc-relay</h3>' +
+      '    <p class="mw-relay-desc">Meonest 和 Meonow 默认设置 <code class="mw-inline-code">public_relays = false</code>，你的桌面画面和文件不会绕道第三方服务器。如果出门在外两头都打不通直连，或想跨网唤醒家里的 Mac，可以用单容器自己跑开源的 <code class="mw-inline-code">rc-relay</code>（v1.3.3），中转节点本身看不见任何画面和文件。</p>' +
       '    <div class="mw-relay-meta">' +
-      '      <span>放行端口：7843 TCP/UDP · 7842 UDP</span>' +
-      '      <span>支持直连断路 2 秒内快切与跨网 WOL 代理</span>' +
+      '      <span>需要放行：7843 TCP/UDP · 7842 UDP</span>' +
+      '      <span>直连断开 2 秒内自动切中转，也支持跨网唤醒</span>' +
       '    </div>' +
       '  </div>' +
       '  <div class="mw-code-shell">' +

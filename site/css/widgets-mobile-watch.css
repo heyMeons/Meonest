@@ -83,6 +83,7 @@
   font-size: 13.5px;
   line-height: 1.55;
   color: var(--ink-2, #6b6b68);
+  text-wrap: pretty;
 }
 
 /* Liquid Glass Segmented Control */
@@ -2555,6 +2556,7 @@
   font-size: 13.5px;
   line-height: 1.65;
   color: var(--ink-2, #6b6b68);
+  text-wrap: pretty;
 }
 
 .mw-inline-code {

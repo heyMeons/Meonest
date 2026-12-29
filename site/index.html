@@ -4,8 +4,19 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
   <meta name="theme-color" content="#ffffff" id="meon-theme-color">
-  <title>Meon · 三端一座桥，重锚在 Mac</title>
-  <meta name="description" content="Meonest、Meonow 与 Meonum：把重算力、敏感凭据与宿主控制权锚定在 Mac，让感知与操控沿端到端加密桥梁流向此刻离你最近的那块屏幕。">
+  <title>Meonest · Meonow · Meonum — 电脑留在桌上，工作跟着你走</title>
+  <meta name="description" content="Meonest、Meonow 与 Meonum：电脑留在桌上，工作跟着你走。数据和密码都留在你自己的 Mac 上，手机与手表随时接着用。">
+  <link rel="canonical" href="https://nest.meon.uno/">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://nest.meon.uno/">
+  <meta property="og:site_name" content="Meonest · Meonow · Meonum">
+  <meta property="og:title" content="Meonest · Meonow · Meonum — 电脑留在桌上，工作跟着你走">
+  <meta property="og:description" content="坐桌前看清 AI、邮件与机器状态；离了座用手机唤醒、传文件、接着用桌面；腾不出手抬腕看一眼 AI 额度。开源免费，数据和密码留在你自己的 Mac 上。">
+  <meta property="og:image" content="https://nest.meon.uno/assets/icon-meonest.webp">
+  <meta name="twitter:card" content="summary">
+  <meta name="twitter:title" content="Meonest · Meonow · Meonum — 电脑留在桌上，工作跟着你走">
+  <meta name="twitter:description" content="电脑留在桌上，工作跟着你走。数据和密码都留在你自己的 Mac 上，手机与手表随时接着用。">
+  <meta name="twitter:image" content="https://nest.meon.uno/assets/icon-meonest.webp">
   <link rel="icon" type="image/webp" href="./assets/icon-meonest.webp">
   <script>
     try {
@@ -32,30 +43,37 @@
   <!-- Minimalist floating header -->
   <header class="nav" id="site-nav">
     <div class="nav-inner">
-      <a class="brand" href="#top" aria-label="Meon 返回顶部">
-        <img class="brand-sticker" src="./assets/icon-meonest.webp" alt="" width="28" height="28" decoding="async">
-        <span class="brand-name">Meon</span>
-      </a>
+      <div class="brand-trio" role="navigation" aria-label="快速跳转三端产品">
+        <a class="brand-icon-link" href="#meonest" data-brand-target="meonest" title="Meonest · 桌面端" aria-label="跳至 Meonest 桌面端">
+          <img src="./assets/icon-meonest.webp" alt="Meonest" width="28" height="28" decoding="async">
+        </a>
+        <a class="brand-icon-link" href="#meonow" data-brand-target="meonow" title="Meonow · 移动端" aria-label="跳至 Meonow 移动端">
+          <img src="./assets/icon-meonow.webp" alt="Meonow" width="28" height="28" decoding="async">
+        </a>
+        <a class="brand-icon-link" href="#meonum" data-brand-target="meonum" title="Meonum · 手表端" aria-label="跳至 Meonum 手表端">
+          <img src="./assets/icon-meonum.webp" alt="Meonum" width="28" height="28" decoding="async">
+        </a>
+      </div>
 
       <nav class="nav-right" aria-label="主导航">
         <ul class="nav-links">
           <li><a href="#meonest">Meonest</a></li>
           <li><a href="#meonow">Meonow</a></li>
           <li><a href="#meonum">Meonum</a></li>
-          <li><a href="#architecture">架构</a></li>
-          <li>
-            <a class="nav-ext" data-config-href="AUTHOR_URL" href="https://meon.uno" target="_blank" rel="noopener">
-              by meon.uno<span class="ext-arrow" aria-hidden="true">↗</span>
-            </a>
-          </li>
+          <li><a href="#architecture">架构介绍</a></li>
         </ul>
 
-        <div class="nav-cta-slot">
-          <a class="btn btn--ink btn--nav" href="#download">
-            <svg class="btn-ico" width="13" height="13" viewBox="0 0 16 16" fill="none" aria-hidden="true">
-              <path d="M8 2.25v8.25m0 0-3.25-3.25M8 10.5l3.25-3.25M2.75 13.25h10.5" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"/>
+        <div class="nav-actions">
+          <a class="btn btn--pill-soft btn--nav-author" data-config-href="AUTHOR_URL" href="https://meon.uno" target="_blank" rel="noopener">
+            <span>meon.uno</span>
+            <span class="ext-arrow" aria-hidden="true">↗</span>
+          </a>
+
+          <a class="btn btn--ink btn--nav" data-config-href="RELEASES_URL" href="https://github.com/heyMeons/Meonest/releases/latest" target="_blank" rel="noopener">
+            <svg class="btn-ico" width="14" height="14" viewBox="0 0 16 16" fill="currentColor" aria-hidden="true">
+              <path d="M8 0.5a7.5 7.5 0 0 0-2.37 14.62c.38.07.52-.16.52-.36 0-.18-.01-.77-.01-1.4-2.1.46-2.54-.89-2.54-.89-.34-.88-.84-1.11-.84-1.11-.69-.47.05-.46.05-.46.76.05 1.16.78 1.16.78.68 1.16 1.77.82 2.21.63.07-.49.26-.82.48-1.01-1.68-.19-3.44-.84-3.44-3.74 0-.83.3-1.5.78-2.03-.08-.19-.34-.96.07-2 0 0 .64-.2 2.09.78a7.2 7.2 0 0 1 3.8 0c1.45-.98 2.09-.78 2.09-.78.41 1.04.15 1.81.07 2 .49.53.78 1.2.78 2.03 0 2.91-1.77 3.55-3.45 3.73.27.24.51.7.51 1.41 0 1.02-.01 1.84-.01 2.09 0 .2.14.44.52.36A7.5 7.5 0 0 0 8 .5Z"/>
             </svg>
-            <span>下载三端</span>
+            <span>前往 GitHub</span>
           </a>
         </div>
 
@@ -72,23 +90,23 @@
   <nav class="mobile-drawer" id="mobile-drawer" aria-label="移动端导航" hidden>
     <div class="mobile-drawer-list">
       <a class="mobile-link" href="#meonest">
-        <img src="./assets/icon-meonest.webp" alt="" width="26" height="26" loading="lazy" decoding="async">
-        <span><strong>Meonest</strong><small>macOS 桌面重柱 · v1.0.0</small></span>
+        <img src="./assets/icon-meonest.webp" alt="" width="28" height="28" loading="lazy" decoding="async">
+        <span><strong>Meonest</strong><small>macOS v1.0.0 · 桌面端</small></span>
       </a>
       <a class="mobile-link" href="#meonow">
-        <img src="./assets/icon-meonow.webp" alt="" width="26" height="26" loading="lazy" decoding="async">
-        <span><strong>Meonow</strong><small>Android / iOS 随身延展 · v1.3.32</small></span>
+        <img src="./assets/icon-meonow.webp" alt="" width="28" height="28" loading="lazy" decoding="async">
+        <span><strong>Meonow</strong><small>Android v1.3.32 / iOS 0.6.0 · 移动端</small></span>
       </a>
       <a class="mobile-link" href="#meonum">
-        <img src="./assets/icon-meonum.webp" alt="" width="26" height="26" loading="lazy" decoding="async">
-        <span><strong>Meonum</strong><small>腕上轻量读数 · v1.1.3</small></span>
+        <img src="./assets/icon-meonum.webp" alt="" width="28" height="28" loading="lazy" decoding="async">
+        <span><strong>Meonum</strong><small>v1.1.3 · 手表端</small></span>
       </a>
     </div>
     <div class="mobile-drawer-sub">
-      <a href="#architecture">三端桥梁架构</a>
-      <a href="#questions">常见问题与诚实边界</a>
-      <a href="#download">下载三端安装包</a>
-      <a data-config-href="AUTHOR_URL" href="https://meon.uno" target="_blank" rel="noopener">by meon.uno ↗</a>
+      <a href="#architecture">架构介绍</a>
+      <a href="#questions">常见问题与真实限制</a>
+      <a href="#download">开源下载</a>
+      <a data-config-href="AUTHOR_URL" href="https://meon.uno" target="_blank" rel="noopener">meon.uno ↗</a>
     </div>
   </nav>
 
@@ -97,20 +115,20 @@
     <section class="hero" id="top" aria-labelledby="hero-heading">
       <div class="wrap">
         <div class="hero-copy">
-          <div class="hero-stickers" role="group" aria-label="切换首屏三端舞台焦点">
-            <button type="button" class="hero-sticker is-active" data-hero-mode="meonest" aria-pressed="true">
+          <div class="hero-stickers" role="group" aria-label="切换三端展示，再次点击可跳至详细介绍">
+            <button type="button" class="hero-sticker is-active" data-hero-mode="meonest" aria-pressed="true" title="切换 Meonest 演示，再次点击前往详解">
               <span class="sticker-frame">
                 <img src="./assets/icon-meonest.webp" alt="Meonest" width="46" height="46" decoding="async">
               </span>
               <span class="sticker-label">Meonest</span>
             </button>
-            <button type="button" class="hero-sticker" data-hero-mode="meonow" aria-pressed="false">
+            <button type="button" class="hero-sticker" data-hero-mode="meonow" aria-pressed="false" title="切换 Meonow 演示，再次点击前往详解">
               <span class="sticker-frame">
                 <img src="./assets/icon-meonow.webp" alt="Meonow" width="46" height="46" decoding="async">
               </span>
               <span class="sticker-label">Meonow</span>
             </button>
-            <button type="button" class="hero-sticker" data-hero-mode="meonum" aria-pressed="false">
+            <button type="button" class="hero-sticker" data-hero-mode="meonum" aria-pressed="false" title="切换 Meonum 演示，再次点击前往详解">
               <span class="sticker-frame">
                 <img src="./assets/icon-meonum.webp" alt="Meonum" width="46" height="46" decoding="async">
               </span>
@@ -118,12 +136,12 @@
             </button>
           </div>
 
-          <h1 class="hero-title" id="hero-heading">
-            <span class="hero-lead">三端一座桥，重锚在 Mac。</span>
+          <h1 class="hero-title claim" id="hero-heading">
+            <span class="hero-lead">电脑留在桌上，工作跟着你走。</span>
             <span class="hero-rotator" id="hero-rotator" aria-live="polite">
-              <span class="hero-rotator-item is-active" data-rotator-mode="meonest">在桌前，用 Meonest 守住 AI、邮件与宿主。</span>
-              <span class="hero-rotator-item" data-rotator-mode="meonow">离席时，用 Meonow 免开流唤醒、快传与接管。</span>
-              <span class="hero-rotator-item" data-rotator-mode="meonum">抬腕间，用 Meonum 按需直拉余量、拉完即断。</span>
+              <span class="hero-rotator-item is-active" data-rotator-mode="meonest">坐桌前，AI 进度、邮件和机器状态都在眼皮底下。</span>
+              <span class="hero-rotator-item" data-rotator-mode="meonow">离了座，掏出手机就能唤醒、传文件、接着用桌面。</span>
+              <span class="hero-rotator-item" data-rotator-mode="meonum">腾不出手，抬一下手腕，看眼 AI 还剩多少额度。</span>
             </span>
           </h1>
 
@@ -131,19 +149,19 @@
             <a class="btn btn--ink hero-cta" id="hero-primary-cta" data-config-href="RELEASES_URL" href="https://github.com/heyMeons/Meonest/releases/latest" target="_blank" rel="noopener">
               <span class="btn-swap">
                 <span class="btn-label btn-label-a">
-                  <svg class="btn-ico" width="15" height="15" viewBox="0 0 16 16" fill="none" aria-hidden="true">
-                    <path d="M8 2.25v8.25m0 0-3.25-3.25M8 10.5l3.25-3.25M2.75 13.25h10.5" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"/>
+                  <svg class="btn-ico" width="15" height="15" viewBox="0 0 16 16" fill="currentColor" aria-hidden="true">
+                    <path d="M8 0.5a7.5 7.5 0 0 0-2.37 14.62c.38.07.52-.16.52-.36 0-.18-.01-.77-.01-1.4-2.1.46-2.54-.89-2.54-.89-.34-.88-.84-1.11-.84-1.11-.69-.47.05-.46.05-.46.76.05 1.16.78 1.16.78.68 1.16 1.77.82 2.21.63.07-.49.26-.82.48-1.01-1.68-.19-3.44-.84-3.44-3.74 0-.83.3-1.5.78-2.03-.08-.19-.34-.96.07-2 0 0 .64-.2 2.09.78a7.2 7.2 0 0 1 3.8 0c1.45-.98 2.09-.78 2.09-.78.41 1.04.15 1.81.07 2 .49.53.78 1.2.78 2.03 0 2.91-1.77 3.55-3.45 3.73.27.24.51.7.51 1.41 0 1.02-.01 1.84-.01 2.09 0 .2.14.44.52.36A7.5 7.5 0 0 0 8 .5Z"/>
                   </svg>
                   <span>前往 GitHub 下载</span>
                 </span>
-                <span class="btn-label btn-label-b" aria-hidden="true">开源免费 · 获取三端安装包</span>
+                <span class="btn-label btn-label-b" aria-hidden="true">免费开源 · 立即体验</span>
               </span>
             </a>
 
-            <div class="hero-repo-line">
-              <a class="repo-link" data-config-href="GITHUB_REPO" href="https://github.com/heyMeons/Meonest" target="_blank" rel="noopener">github.com/heyMeons/Meonest</a>
-              <button type="button" class="repo-copy" data-copy="https://github.com/heyMeons/Meonest" data-copy-success="已复制 ✓" aria-label="复制 GitHub 仓库地址">复制</button>
-            </div>
+            <a class="btn btn--pill-soft hero-jump" id="hero-jump-btn" href="#meonest">
+              <span class="hero-jump-label">深入了解 Meonest</span>
+              <span class="hero-jump-arrow" aria-hidden="true">↓</span>
+            </a>
           </div>
         </div>
       </div>
@@ -161,14 +179,13 @@
           <div class="section-mark">
             <img class="sticker-mark" src="./assets/icon-meonest.webp" alt="Meonest" width="48" height="48" loading="lazy" decoding="async">
             <div class="section-mark-meta">
-              <span class="mark-kicker">nest · 桌前重锚</span>
-              <span class="mark-ver">macOS v1.0.0</span>
+              <span class="mark-kicker">macOS v1.0.0 · 桌面端</span>
             </div>
           </div>
 
           <h2 class="editorial-title" id="meonest-heading">
-            <span class="ink-lead">Meonest，整座桥梁最重的那根柱子。</span>
-            <span class="ink-lo">本地只读聚合 18 个 AI 工具，就地消化邮件与后台进程，为手机与手表扛起全部远控与脱敏导出。</span>
+            <span class="ink-lead">Meonest，<span class="nowrap">所有事都从 Mac 开始。</span></span>
+            <span class="ink-lo">管好桌前的 AI、邮件和后台进程，也替手机和手表兜住底。</span>
           </h2>
 
           <div class="sticky-focus" id="meonest-focus" data-accent="blue" aria-live="polite">
@@ -177,7 +194,7 @@
               <span class="focus-index" data-focus-index>01 / 05</span>
               <span class="focus-title" data-focus-title>AI 任务实时追踪与内联审批</span>
             </div>
-            <p class="focus-summary" data-focus-summary>只读本地会话库与 Unix Socket 双轨发现，卡点原地批复并同步至随身屏幕。</p>
+            <p class="focus-summary" data-focus-summary>同时盯着本地会话和 Hook 事件，遇到需要确认的命令，在底栏原地就能点允许。</p>
           </div>
         </div>
 
@@ -196,14 +213,13 @@
           <div class="section-mark">
             <img class="sticker-mark" src="./assets/icon-meonow.webp" alt="Meonow" width="48" height="48" loading="lazy" decoding="async">
             <div class="section-mark-meta">
-              <span class="mark-kicker">now · 此刻延展</span>
-              <span class="mark-ver">Android v1.3.32 / iOS 0.6.0</span>
+              <span class="mark-kicker">Android v1.3.32 / iOS 0.6.0 · 移动端</span>
             </div>
           </div>
 
           <h2 class="editorial-title" id="meonow-heading">
-            <span class="ink-lead">Meonow，<span class="nowrap">离席不断线</span>的操控延展。</span>
-            <span class="ink-lo">80% 微操作免开视频流秒完成；真要接管桌面时，按手机、折叠屏与平板形态长出最顺手的 1080p 界面。</span>
+            <span class="ink-lead">Meonow，<span class="nowrap">手机就是你的随身副屏。</span></span>
+            <span class="ink-lo">小事不用开画面秒办完，<span class="nowrap">真要干活，</span>摊开手机直接用 1080p 桌面。</span>
           </h2>
 
           <div class="sticky-focus" id="meonow-focus" data-accent="orange" aria-live="polite">
@@ -212,7 +228,7 @@
               <span class="focus-index" data-focus-index>01 / 04</span>
               <span class="focus-title" data-focus-title>零开流轻工作台</span>
             </div>
-            <p class="focus-summary" data-focus-summary>默认不启动视频流与缩略图，原位唤醒、快传与 Mac 快控秒级完成。</p>
+            <p class="focus-summary" data-focus-summary>唤醒电脑、传文件、切虚拟屏或锁屏都不用先拉视频画面，点开就能秒办。</p>
           </div>
         </div>
 
@@ -231,29 +247,29 @@
           <div class="section-mark section-mark--center">
             <img class="sticker-mark" src="./assets/icon-meonum.webp" alt="Meonum" width="52" height="52" loading="lazy" decoding="async">
             <div class="section-mark-meta">
-              <span class="mark-kicker">num · 腕上读数 · v1.1.3</span>
+              <span class="mark-kicker">v1.1.3 · 手表端</span>
             </div>
           </div>
 
           <h2 class="editorial-title editorial-title--center" id="meonum-heading">
-            <span class="ink-lead">Meonum，刻意只做一件事。</span>
-            <span class="ink-lo">抬腕两秒确认 AI 额度与任务态势，<span class="nowrap">拉完即断</span>、零凭据落腕、零后台耗电。</span>
+            <span class="ink-lead">Meonum，就干这一件事。</span>
+            <span class="ink-lo">抬起手腕看一眼 AI 额度，<span class="nowrap">看完就断开，</span>不耗电也不存密码。</span>
           </h2>
         </div>
 
         <div id="meonum-watch-mount" class="watch-stage"></div>
 
-        <p class="pause-footnote">适用于 Wear OS 与独立 Android 手表（API 29+）· 暂未提供 Apple Watch（watchOS）版本 · 仅作只读感知末梢，不含腕上远控与远程唤醒</p>
+        <p class="pause-footnote">适用于 Wear OS 与独立 Android 手表（API 29+）· 暂未提供 Apple Watch（watchOS）版本 · 仅用于查看额度与进度，不含腕上远控</p>
       </div>
     </section>
 
-    <!-- Open transparent bridge architecture -->
+    <!-- Open transparent architecture -->
     <section class="open-section" id="architecture" aria-labelledby="arch-heading">
       <div class="wrap">
         <div class="open-head">
           <h2 class="editorial-title" id="arch-heading">
-            <span class="ink-lead">一条桥梁，三种重量。</span>
-            <span class="ink-lo">默认关闭公共中转，所有凭据与本地账本始终留在 Mac。</span>
+            <span class="ink-lead">三台设备，怎么连成一条线。</span>
+            <span class="ink-lo">数据和密码都留在你自己的 Mac 上，不经过第三方服务器。</span>
           </h2>
         </div>
 
@@ -264,71 +280,71 @@
     <!-- Monocle-style pure typographic FAQ & honest limits -->
     <section class="open-section faq-section" id="questions" aria-labelledby="faq-heading">
       <div class="wrap faq-wrap">
-        <h2 class="section-h2" id="faq-heading">常见问题与诚实边界</h2>
+        <h2 class="section-h2" id="faq-heading">常见问题与真实限制</h2>
 
         <div class="faq-list">
           <details class="faq-item" open>
             <summary class="faq-q">
-              <span>为什么把重算力、AI 账本与宿主控制权全部锚定在 Mac，而不是做成云端同步面板？</span>
+              <span>为什么非得以 Mac 为中心，不做成三个独立云端工具？</span>
               <svg class="faq-plus" width="14" height="14" viewBox="0 0 14 14" fill="none" aria-hidden="true">
                 <path d="M7 1.5v11M1.5 7h11" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/>
               </svg>
             </summary>
             <div class="faq-a">
-              <p>因为你本机跑着多个 AI 工具的本地数据库、登录态、邮箱应用专用密码与系统远控权限。Meon 家族只守两条边界律：所有敏感凭据与宿主控制权绝不离开 Mac；同时明确什么必须停在桌前就地消化——4 层行动邮件与失控 AI 后台进程故意留在 Mac 边界内，不污染手机与手表。</p>
-              <p>跨越桥梁传给 <strong>Meonow</strong> 与 <strong>Meonum</strong> 的额度状态，均由 <strong>Meonest</strong> 剥离 API Key、Cookie 与邮箱域名后，以仅本机可读权限（<code>0600</code>）原子导出单份脱敏快照；手表端通过只读意图直拉该文件并拒绝列目录，拉完立即断开。</p>
+              <p>你本机跑着的 AI 本地会话、登录态、邮箱应用专用密码和系统远控权限都在 Mac 上。所有敏感密码和机器控制权都留在 Mac，高噪音的邮件分拣和失控后台进程也在桌前直接消化，不打扰手机和手表。</p>
+              <p>传给 <strong>Meonow</strong> 和 <strong>Meonum</strong> 的额度状态，由 <strong>Meonest</strong> 剥离 API Key、Cookie 和邮箱域名后，以仅本机可读权限（<code>0600</code>）导出单份脱敏快照；手表端只允许读取这一份文件、拒绝列目录，看完立刻断开。</p>
             </div>
           </details>
 
           <details class="faq-item">
             <summary class="faq-q">
-              <span>为什么默认关闭公共中转（<code>public_relays = false</code>），出门在外没有公网 IP 怎么连？</span>
+              <span>默认关掉了公共中转（<code>public_relays = false</code>），出门在外没有公网 IP 怎么连？</span>
               <svg class="faq-plus" width="14" height="14" viewBox="0 0 14 14" fill="none" aria-hidden="true">
                 <path d="M7 1.5v11M1.5 7h11" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/>
               </svg>
             </summary>
             <div class="faq-a">
-              <p>个人自有设备互连不该默认把桌面画面与文件流量绕道第三方公共节点。每台设备本地生成 <code>Ed25519</code> 密钥并全程走 <code>iroh</code> QUIC TLS 1.3 端到端加密，默认严格按<strong>局域网直连（含手机热点与 USB 共享）→ IPv6 P2P 打洞 → 自建私有 <code>rc-relay</code></strong> 顺位选路。</p>
-              <p>若两端处于双对称 NAT 且没有 IPv6，可用单容器 Docker 在自己的轻量服务器或家庭内网部署 <code>rc-relay v1.3.3</code>（支持同端口 UDP 快速通道、断路 2 秒内快切以及跨网签名 WOL 唤醒，中转端无法解密任何内容）；若暂不自建，也可在设置页手动开启公共中转作为兜底。</p>
+              <p>自己名下的设备互连，画面和文件默认不该绕道陌生人的公共节点。每台设备本地生成 <code>Ed25519</code> 密钥并全程走 <code>iroh</code> QUIC TLS 1.3 端到端加密，默认严格按<strong>局域网直连（含手机热点与 USB 共享）→ IPv6 点对点打洞 → 自建私有 <code>rc-relay</code></strong> 顺序连接。</p>
+              <p>若遇到双对称 NAT 且没有 IPv6，一条 Docker 命令即可在自己的服务器或家庭内网跑起 <code>rc-relay v1.3.3</code>（支持同端口 UDP 加速、断路 2 秒内快切以及跨网签名 WOL 唤醒，中转端解不开任何明文）；若暂不想自建，也可以在设置里手动开启公共中转作为兜底。</p>
             </div>
           </details>
 
           <details class="faq-item">
             <summary class="faq-q">
-              <span>Meonow 的 Android 正式版（v1.3.32）与 iOS 侧载测试版（0.6.0）真实差异有多大？</span>
+              <span>Meonow 的 Android 正式版（v1.3.32）和 iOS 侧载测试版（0.6.0）目前差多少？</span>
               <svg class="faq-plus" width="14" height="14" viewBox="0 0 14 14" fill="none" aria-hidden="true">
                 <path d="M7 1.5v11M1.5 7h11" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/>
               </svg>
             </summary>
             <div class="faq-a">
-              <p>两者底层复用同一套 Rust 端到端加密引擎，均完整支持 <code>public_relays = false</code>、自建中转、WOL、硬件解码全屏接管、双向文件与剪贴板以及真实锁屏非阻塞玻璃提示（iOS 另支持画中画、iPad 键鼠与 Apple Pencil）。</p>
-              <p>但上层界面尚未同步：<strong>iOS 0.6.0 目前仍为侧载测试版</strong>，需通过 AltStore、Sideloadly 或 Xcode 自签安装（免费 Apple ID 每 7 天重签，退后台约 30 秒挂起、3 分钟内回前台可恢复），且<strong>暂未同步</strong> Android <code>v1.3.32</code> 的零开流轻工作台、AI 实时态势条、免开流电脑文件直览、内置持久化 Agent 容器与合并键盘球。</p>
+              <p>两者底层共用同一套 Rust 端到端加密引擎，均完整支持 <code>public_relays = false</code>、自建中转、WOL、硬件解码全屏接管、双向文件剪贴板以及真实锁屏非阻塞玻璃提示（iOS 另支持画中画、iPad 键鼠与 Apple Pencil）。</p>
+              <p>但上层页面还没对齐：<strong>iOS 0.6.0 目前仍为侧载测试版</strong>，需通过 AltStore、Sideloadly 或 Xcode 自签安装（免费 Apple ID 每 7 天重签，切后台约 30 秒挂起、3 分钟内切回可恢复），且<strong>暂未同步</strong> Android <code>v1.3.32</code> 的免开流工作台、AI 实时提醒条、免开流电脑文件直览、内置持久化 Agent 页面与折叠屏半折键鼠。</p>
             </div>
           </details>
 
           <details class="faq-item">
             <summary class="faq-q">
-              <span>Meonest 对 macOS 硬件、系统权限与合盖电源有哪些硬性限制？</span>
+              <span>Meonest 对 Mac 机型、系统权限和合盖休眠有什么限制？</span>
               <svg class="faq-plus" width="14" height="14" viewBox="0 0 14 14" fill="none" aria-hidden="true">
                 <path d="M7 1.5v11M1.5 7h11" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/>
               </svg>
             </summary>
             <div class="faq-a">
               <p><strong>芯片与系统</strong>：当前仅提供 Apple Silicon（<code>arm64</code>，macOS 14.0+）版本，不含 Intel 通用包。虚拟屏（<code>CGVirtualDisplay</code>）、物理屏软断连与高阶液态玻璃依赖 macOS 私有或运行时接口，跨大版本时可能需跟进适配。</p>
-              <p><strong>权限与安全红线</strong>：远控宿主强依赖「屏幕录制」与「辅助功能」权限；若更换本地签名证书覆盖安装，系统钥匙串会失效旧授权，需在远控设置中重输一次本机密码重新绑定自动解锁。此外，Meonest 绝不自动修改系统全局禁休眠，合盖未禁休眠时拒绝断连最后一块物理屏，防止合盖过热或失联；18 个已注册 AI 工具中仅前 6 家读取本地账本或官方额度接口，其余 12 家仅做本机进程检测与 Hook 状态上报，行动邮件需支持 <code>IMAP/SMTP</code> 应用专用密码。</p>
+              <p><strong>权限与安全底线</strong>：远控服务必须授予「屏幕录制」和「辅助功能」权限；更换本地签名证书覆盖安装后，系统钥匙串会失效旧授权，需在远控设置中重输一次本机密码重新绑定自动解锁。此外 Meonest 绝不自动修改系统全局禁休眠，合盖未禁休眠时拒绝断连最后一块物理屏，防止合盖过热或失联；18 个已注册 AI 工具中前 6 家读取本地账本或官方额度接口，其余 12 家只识别进程与 Hook 状态，行动邮件需邮箱支持 <code>IMAP/SMTP</code> 应用专用密码。</p>
             </div>
           </details>
 
           <details class="faq-item">
             <summary class="faq-q">
-              <span>开源协议为何同时包含 GPL-3.0、AGPL-3.0 与 MIT，上游致谢如何划分？</span>
+              <span>为什么仓库里同时有 GPL-3.0、AGPL-3.0 和 MIT 三种开源协议？</span>
               <svg class="faq-plus" width="14" height="14" viewBox="0 0 14 14" fill="none" aria-hidden="true">
                 <path d="M7 1.5v11M1.5 7h11" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/>
               </svg>
             </summary>
             <div class="faq-a">
-              <p>仓库按模块明确划分协议边界：Meonest macOS 主应用、液态玻璃桥接层与核心模块为 <strong><code>GPL-3.0</code></strong>（衍生自 Tungsten Edge <code>GPL-3.0-or-later</code> 与 QuotaView <code>GPL-3.0</code>，并遵守商标规范以独立应用名与 Bundle ID 发布）；<code>remote-control/</code> 全子树（嵌入式无头守护、Meonow、Meonum、<code>rc-relay</code>）为 <strong><code>AGPL-3.0-only</code></strong>（衍生自 Remote Control，与主应用以独立进程经 Unix Socket 通信）；3 枚原生 Objective-C 硬件助手与视觉分层规范引用为 <strong><code>MIT</code></strong>（适配自 Meon's Tools 与 Liquid-Glass-Design-Spec）。</p>
-              <p>各第三方 AI 工具图标归其各自版权方所有，仅用于标识用户本机已连接的本地工具，详见仓库根目录 <code>LICENSE</code> 与 <code>NOTICE.md</code>。</p>
+              <p>仓库按模块明确划分协议：Meonest macOS 主应用、液态玻璃桥接层与核心模块使用 <strong><code>GPL-3.0</code></strong>（衍生自 Tungsten Edge <code>GPL-3.0-or-later</code> 与 QuotaView <code>GPL-3.0</code>，并按商标规范以独立应用名与 Bundle ID 发布）；<code>remote-control/</code> 全子树（内置无头守护、Meonow、Meonum、<code>rc-relay</code>）使用 <strong><code>AGPL-3.0-only</code></strong>（衍生自 Remote Control，与主应用分进程经 Unix Socket 通信）；3 枚原生 Objective-C 硬件助手与视觉分层规范参考使用 <strong><code>MIT</code></strong>（适配自 Meon's Tools 与 Liquid-Glass-Design-Spec）。</p>
+              <p>各第三方 AI 工具图标归各自版权方所有，仅用于标识用户本机已连接的本地工具，详见仓库根目录 <code>LICENSE</code> 与 <code>NOTICE.md</code>。</p>
             </div>
           </details>
         </div>
@@ -340,8 +356,8 @@
       <div class="wrap">
         <div class="open-head">
           <h2 class="editorial-title" id="download-heading">
-            <span class="ink-lead">开源免费，按你的设备取用。</span>
-            <span class="ink-lo">三端安装包与自建中转统一发布于 GitHub Releases，凭据与数据始终留在自有设备。</span>
+            <span class="ink-lead">拿去用，完全开源。</span>
+            <span class="ink-lo">三端安装包和中转服务都在 GitHub，按需挑着装就行。</span>
           </h2>
         </div>
 
@@ -357,7 +373,7 @@
                 <span class="dl-plat">macOS 14.0+ · Apple Silicon (arm64)</span>
               </div>
             </div>
-            <p class="dl-desc">桌前重柱：AI 任务与 18 工具账本、4 层行动邮件、点阵硬件监控与嵌入式无头远控宿主。未公证包首次打开请右键「打开」或在系统设置放行。</p>
+            <p class="dl-desc">桌面端主力：AI 任务与 18 工具用量、行动邮件、点阵硬件监控，以及内置无头远控服务。未公证包首次打开请右键「打开」或在系统设置放行。</p>
             <div class="dl-act">
               <a class="dl-link" data-config-href="RELEASES_URL" href="https://github.com/heyMeons/Meonest/releases/latest" target="_blank" rel="noopener">下载 macOS 包<span aria-hidden="true">↗</span></a>
             </div>
@@ -374,7 +390,7 @@
                 <span class="dl-plat">Android 10+ (arm64-v8a) · iOS / iPadOS 16+</span>
               </div>
             </div>
-            <p class="dl-desc">Android 提供独立 APK 直接安装与端内推送收包更新；iOS 侧载测试版提供未签名 IPA，需使用 AltStore、Sideloadly 或 Xcode 自签安装。</p>
+            <p class="dl-desc">Android 提供独立 APK 直接安装与端内推送收包更新；iOS 测试版提供未签名 IPA，需使用 AltStore、Sideloadly 或 Xcode 自签安装。</p>
             <div class="dl-act">
               <a class="dl-link" data-config-href="RELEASES_URL" href="https://github.com/heyMeons/Meonest/releases/latest" target="_blank" rel="noopener">获取移动端<span aria-hidden="true">↗</span></a>
             </div>
@@ -391,7 +407,7 @@
                 <span class="dl-plat">Wear OS / 独立 Android 手表 (API 29+)</span>
               </div>
             </div>
-            <p class="dl-desc">抬腕两秒查看主力 AI 余量槽位与实时任务态势，按需直拉脱敏快照、拉完即断、零凭据落腕。暂未提供 watchOS 版本。</p>
+            <p class="dl-desc">抬起手腕看一眼主力 AI 剩余额度与当前进度，看完立即断开，零凭据落腕。暂未提供 watchOS 版本。</p>
             <div class="dl-act">
               <a class="dl-link" data-config-href="RELEASES_URL" href="https://github.com/heyMeons/Meonest/releases/latest" target="_blank" rel="noopener">下载手表 APK<span aria-hidden="true">↗</span></a>
             </div>
@@ -414,7 +430,7 @@
                 <span class="dl-plat">Linux amd64 / arm64 · Docker</span>
               </div>
             </div>
-            <p class="dl-desc">无 IPv6 双对称 NAT 或跨网唤醒睡眠 Mac 时的私有加密中转。单容器部署，支持同端口 UDP/TCP 与交互式终端管理面板。</p>
+            <p class="dl-desc">无 IPv6 双对称 NAT 或跨网唤醒睡眠 Mac 时用的私有加密中转。单容器部署，支持同端口 UDP/TCP 与终端管理面板。</p>
             <div class="dl-act">
               <a class="dl-link" data-config-href="RELEASES_URL" href="https://github.com/heyMeons/Meonest/releases/latest" target="_blank" rel="noopener">获取中转包<span aria-hidden="true">↗</span></a>
             </div>
@@ -423,8 +439,8 @@
 
         <div class="dl-cta-bar">
           <a class="btn btn--ink" data-config-href="RELEASES_URL" href="https://github.com/heyMeons/Meonest/releases/latest" target="_blank" rel="noopener">
-            <svg class="btn-ico" width="15" height="15" viewBox="0 0 16 16" fill="none" aria-hidden="true">
-              <path d="M8 2.25v8.25m0 0-3.25-3.25M8 10.5l3.25-3.25M2.75 13.25h10.5" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"/>
+            <svg class="btn-ico" width="15" height="15" viewBox="0 0 16 16" fill="currentColor" aria-hidden="true">
+              <path d="M8 0.5a7.5 7.5 0 0 0-2.37 14.62c.38.07.52-.16.52-.36 0-.18-.01-.77-.01-1.4-2.1.46-2.54-.89-2.54-.89-.34-.88-.84-1.11-.84-1.11-.69-.47.05-.46.05-.46.76.05 1.16.78 1.16.78.68 1.16 1.77.82 2.21.63.07-.49.26-.82.48-1.01-1.68-.19-3.44-.84-3.44-3.74 0-.83.3-1.5.78-2.03-.08-.19-.34-.96.07-2 0 0 .64-.2 2.09.78a7.2 7.2 0 0 1 3.8 0c1.45-.98 2.09-.78 2.09-.78.41 1.04.15 1.81.07 2 .49.53.78 1.2.78 2.03 0 2.91-1.77 3.55-3.45 3.73.27.24.51.7.51 1.41 0 1.02-.01 1.84-.01 2.09 0 .2.14.44.52.36A7.5 7.5 0 0 0 8 .5Z"/>
             </svg>
             <span>前往 GitHub Releases</span>
           </a>
@@ -459,6 +475,7 @@
   <div class="sr-only" id="meon-live-region" aria-live="polite" aria-atomic="true"></div>
 
   <script defer src="./js/core.js"></script>
+  <script defer src="./js/meon-shaders.js"></script>
   <script defer src="./js/hero-stage.js"></script>
   <script defer src="./js/widgets-meonest.js"></script>
   <script defer src="./js/widgets-mobile-watch.js"></script>
