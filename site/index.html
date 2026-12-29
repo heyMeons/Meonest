@@ -43,16 +43,25 @@
   <!-- Minimalist floating header -->
   <header class="nav" id="site-nav">
     <div class="nav-inner">
-      <div class="brand-trio" role="navigation" aria-label="快速跳转三端产品">
-        <a class="brand-icon-link" href="#meonest" data-brand-target="meonest" title="Meonest · 桌面端" aria-label="跳至 Meonest 桌面端">
-          <img src="./assets/icon-meonest.webp" alt="Meonest" width="28" height="28" decoding="async">
-        </a>
-        <a class="brand-icon-link" href="#meonow" data-brand-target="meonow" title="Meonow · 移动端" aria-label="跳至 Meonow 移动端">
-          <img src="./assets/icon-meonow.webp" alt="Meonow" width="28" height="28" decoding="async">
-        </a>
-        <a class="brand-icon-link" href="#meonum" data-brand-target="meonum" title="Meonum · 手表端" aria-label="跳至 Meonum 手表端">
-          <img src="./assets/icon-meonum.webp" alt="Meonum" width="28" height="28" decoding="async">
-        </a>
+      <div class="hero-stickers nav-stickers" role="group" aria-label="切换三端展示或跳至详细介绍">
+        <button type="button" class="hero-sticker is-active" data-hero-mode="meonest" aria-pressed="true" title="切换 Meonest 演示，再次点击或浏览正文时跳至详解">
+          <span class="sticker-frame">
+            <img src="./assets/icon-meonest.webp" alt="Meonest" width="38" height="38" decoding="async">
+          </span>
+          <span class="sticker-label">Meonest</span>
+        </button>
+        <button type="button" class="hero-sticker" data-hero-mode="meonow" aria-pressed="false" title="切换 Meonow 演示，再次点击或浏览正文时跳至详解">
+          <span class="sticker-frame">
+            <img src="./assets/icon-meonow.webp" alt="Meonow" width="38" height="38" decoding="async">
+          </span>
+          <span class="sticker-label">Meonow</span>
+        </button>
+        <button type="button" class="hero-sticker" data-hero-mode="meonum" aria-pressed="false" title="切换 Meonum 演示，再次点击或浏览正文时跳至详解">
+          <span class="sticker-frame">
+            <img src="./assets/icon-meonum.webp" alt="Meonum" width="38" height="38" decoding="async">
+          </span>
+          <span class="sticker-label">Meonum</span>
+        </button>
       </div>
 
       <nav class="nav-right" aria-label="主导航">
@@ -115,27 +124,6 @@
     <section class="hero" id="top" aria-labelledby="hero-heading">
       <div class="wrap">
         <div class="hero-copy">
-          <div class="hero-stickers" role="group" aria-label="切换三端展示，再次点击可跳至详细介绍">
-            <button type="button" class="hero-sticker is-active" data-hero-mode="meonest" aria-pressed="true" title="切换 Meonest 演示，再次点击前往详解">
-              <span class="sticker-frame">
-                <img src="./assets/icon-meonest.webp" alt="Meonest" width="46" height="46" decoding="async">
-              </span>
-              <span class="sticker-label">Meonest</span>
-            </button>
-            <button type="button" class="hero-sticker" data-hero-mode="meonow" aria-pressed="false" title="切换 Meonow 演示，再次点击前往详解">
-              <span class="sticker-frame">
-                <img src="./assets/icon-meonow.webp" alt="Meonow" width="46" height="46" decoding="async">
-              </span>
-              <span class="sticker-label">Meonow</span>
-            </button>
-            <button type="button" class="hero-sticker" data-hero-mode="meonum" aria-pressed="false" title="切换 Meonum 演示，再次点击前往详解">
-              <span class="sticker-frame">
-                <img src="./assets/icon-meonum.webp" alt="Meonum" width="46" height="46" decoding="async">
-              </span>
-              <span class="sticker-label">Meonum</span>
-            </button>
-          </div>
-
           <h1 class="hero-title claim" id="hero-heading">
             <span class="hero-lead">电脑留在桌上，工作跟着你走。</span>
             <span class="hero-rotator" id="hero-rotator" aria-live="polite">

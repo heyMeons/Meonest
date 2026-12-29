@@ -339,14 +339,16 @@
         const idx = modes.indexOf(mode);
         if (idx === -1) return;
 
+        const inBodyContent = window.scrollY > 260;
         const alreadyActive = idx === currentIndex && userPinned;
         userPinned = true;
         stopAuto();
 
-        if (alreadyActive) {
+        if (inBodyContent || alreadyActive) {
+          setSlide(idx, 'hero-icons');
           const target = document.getElementById(mode);
           if (target) {
-            const top = Math.max(0, Math.round(target.getBoundingClientRect().top + window.scrollY - 88));
+            const top = Math.max(0, Math.round(target.getBoundingClientRect().top + window.scrollY - 104));
             window.scrollTo({ top, behavior: prefersReduced.matches ? 'instant' : 'smooth' });
             if (window.location.hash !== '#' + mode) {
               history.pushState(null, '', '#' + mode);
@@ -456,19 +458,13 @@
 
   function initNavActiveHighlight() {
     const links = Array.from(document.querySelectorAll('.nav-links a[href^="#"]'));
-    const brandIcons = Array.from(document.querySelectorAll('.brand-icon-link[data-brand-target]'));
-    if (!links.length && !brandIcons.length) return;
+    const navStickers = Array.from(document.querySelectorAll('.nav-stickers .hero-sticker[data-hero-mode]'));
+    if (!links.length && !navStickers.length) return;
 
     const linkById = new Map();
     links.forEach((a) => {
       const id = (a.getAttribute('href') || '').slice(1);
       if (id) linkById.set(id, a);
-    });
-
-    const brandById = new Map();
-    brandIcons.forEach((a) => {
-      const id = a.getAttribute('data-brand-target');
-      if (id) brandById.set(id, a);
     });
 
     const sectionIds = ['top', 'meonest', 'meonow', 'meonum', 'architecture', 'questions', 'download'];
@@ -487,7 +483,7 @@
       if (atBottom) {
         activeId = 'download';
       } else {
-        const probeY = Math.max(132, Math.min(280, window.innerHeight * 0.3));
+        const probeY = Math.max(144, Math.min(280, window.innerHeight * 0.3));
         for (let i = 0; i < sections.length; i += 1) {
           const rect = sections[i].el.getBoundingClientRect();
           if (rect.top <= probeY) {
@@ -500,9 +496,13 @@
       const matched = linkById.get(activeId);
       if (matched) matched.classList.add('is-current');
 
-      brandIcons.forEach((a) => a.classList.remove('is-current'));
-      const matchedBrand = brandById.get(activeId);
-      if (matchedBrand) matchedBrand.classList.add('is-current');
+      if (activeId === 'meonest' || activeId === 'meonow' || activeId === 'meonum') {
+        navStickers.forEach((btn) => {
+          const active = btn.dataset.heroMode === activeId;
+          btn.classList.toggle('is-active', active);
+          btn.setAttribute('aria-pressed', String(active));
+        });
+      }
     }
 
     function scheduleSpy() {
@@ -519,7 +519,7 @@
   function initDeepLinks() {
     const validTargets = new Set(['meonest', 'meonow', 'meonum', 'architecture', 'questions', 'download']);
     const heroModes = new Set(['meonest', 'meonow', 'meonum']);
-    const navOffset = 88;
+    const navOffset = 104;
     let highlightTimer = null;
     let userScrolled = false;
     let settleObserver = null;
