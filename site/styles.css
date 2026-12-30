@@ -154,7 +154,7 @@ code {
 }
 
 section[id] {
-  scroll-margin-top: 112px;
+  scroll-margin-top: 96px;
 }
 
 /* ==========================================================================
@@ -166,7 +166,7 @@ section[id] {
   top: 0;
   left: 0;
   right: 0;
-  height: 116px;
+  height: 98px;
   pointer-events: none;
   z-index: 40;
 }
@@ -280,6 +280,7 @@ html.is-scrolled .edge::after {
 .nav-stickers {
   pointer-events: auto;
   margin-bottom: 0;
+  padding: 4px 14px 4px 0;
 }
 
 .nav-right {
@@ -437,7 +438,7 @@ html.is-scrolled .edge::after {
 
 .mobile-drawer {
   position: fixed;
-  top: 90px;
+  top: 76px;
   left: 16px;
   right: 16px;
   z-index: 48;
@@ -948,7 +949,7 @@ input[type="checkbox"].mac-switch:checked::after {
    ========================================================================== */
 
 .hero {
-  padding-top: clamp(134px, 14.5vh, 172px);
+  padding-top: clamp(118px, 13vh, 152px);
   padding-bottom: clamp(48px, 6vw, 88px);
 }
 
@@ -959,20 +960,51 @@ input[type="checkbox"].mac-switch:checked::after {
 .hero-stickers {
   display: inline-flex;
   align-items: center;
-  gap: 20px;
+  gap: 0;
 }
 
 .hero-sticker {
+  position: relative;
   display: inline-flex;
-  flex-direction: column;
   align-items: center;
-  gap: 6px;
-  padding: 2px 3px 0;
+  justify-content: center;
+  padding: 0;
   border: 0;
   background: transparent;
-  border-radius: 14px;
-  color: var(--ink-3);
-  transition: color 220ms var(--ease-out);
+  border-radius: 13px;
+  transition:
+    margin-left 340ms var(--ease-out),
+    transform 320ms var(--ease-out);
+}
+
+.hero-sticker:nth-child(1) {
+  z-index: 3;
+}
+
+.hero-sticker:nth-child(2) {
+  z-index: 2;
+  margin-left: -14px;
+}
+
+.hero-sticker:nth-child(3) {
+  z-index: 1;
+  margin-left: -14px;
+}
+
+.hero-stickers:hover .hero-sticker:nth-child(2),
+.hero-stickers:hover .hero-sticker:nth-child(3),
+.hero-stickers:has(:focus-visible) .hero-sticker:nth-child(2),
+.hero-stickers:has(:focus-visible) .hero-sticker:nth-child(3) {
+  margin-left: 8px;
+}
+
+.hero-sticker.is-active {
+  z-index: 4;
+}
+
+.hero-sticker:hover,
+.hero-sticker:focus-visible {
+  z-index: 6;
 }
 
 .sticker-frame {
@@ -982,95 +1014,115 @@ input[type="checkbox"].mac-switch:checked::after {
   width: 42px;
   height: 42px;
   border-radius: 12px;
-  background: #ffffff;
+  background: var(--bg);
   padding: 2px;
-  opacity: 0.86;
+  border: 1.5px solid var(--bg);
   box-shadow:
-    0 1px 2px rgb(0 0 0 / 0.05),
-    0 5px 14px -4px rgb(0 0 0 / 0.09);
+    0 1px 2px rgb(0 0 0 / 0.07),
+    0 5px 14px -4px rgb(0 0 0 / 0.12);
   transition:
-    transform 320ms var(--ease-out),
+    transform 340ms var(--ease-out),
     box-shadow 320ms var(--ease-out),
-    opacity 240ms var(--ease-out);
+    opacity 240ms var(--ease-out),
+    border-color 240ms var(--ease-out);
 }
 
 [data-theme="dark"] .sticker-frame {
   background: #1d212b;
+  border-color: var(--bg);
   box-shadow:
-    0 2px 6px rgb(0 0 0 / 0.35),
-    0 8px 18px -4px rgb(0 0 0 / 0.38);
+    0 2px 6px rgb(0 0 0 / 0.42),
+    0 8px 18px -4px rgb(0 0 0 / 0.46);
 }
 
 .sticker-frame img {
-  width: 38px;
-  height: 38px;
-  border-radius: 10px;
+  width: 36px;
+  height: 36px;
+  border-radius: 9.5px;
 }
 
+/* Stacked organic fan tilts at rest */
 .hero-sticker:nth-child(1) .sticker-frame {
-  transform: rotate(-2.5deg);
+  transform: rotate(-5.5deg);
 }
 
 .hero-sticker:nth-child(2) .sticker-frame {
-  transform: rotate(1.8deg);
+  transform: translateY(1px) rotate(2deg);
 }
 
 .hero-sticker:nth-child(3) .sticker-frame {
-  transform: rotate(-1.4deg);
+  transform: translateY(2px) rotate(7.5deg);
 }
 
-.hero-sticker:hover .sticker-frame {
-  opacity: 1;
-  transform: translateY(-4px) rotate(0deg) scale(1.06);
+/* Straighten gently when the stack fans out on hover */
+.hero-stickers:hover .hero-sticker:nth-child(1) .sticker-frame,
+.hero-stickers:has(:focus-visible) .hero-sticker:nth-child(1) .sticker-frame {
+  transform: rotate(-1.5deg);
+}
+
+.hero-stickers:hover .hero-sticker:nth-child(2) .sticker-frame,
+.hero-stickers:has(:focus-visible) .hero-sticker:nth-child(2) .sticker-frame {
+  transform: rotate(0deg);
+}
+
+.hero-stickers:hover .hero-sticker:nth-child(3) .sticker-frame,
+.hero-stickers:has(:focus-visible) .hero-sticker:nth-child(3) .sticker-frame {
+  transform: rotate(1.5deg);
+}
+
+/* Individual icon lift on hover */
+.hero-stickers .hero-sticker:hover .sticker-frame,
+.hero-stickers .hero-sticker:focus-visible .sticker-frame {
+  transform: translateY(-4px) rotate(0deg) scale(1.09);
   box-shadow:
-    0 3px 8px rgb(0 0 0 / 0.08),
-    0 12px 24px -6px rgb(27 102 232 / 0.24);
+    0 4px 10px rgb(0 0 0 / 0.10),
+    0 12px 24px -6px rgb(27 102 232 / 0.28);
 }
 
-.hero-sticker.is-active {
-  color: var(--ink);
+.hero-stickers .hero-sticker[data-hero-mode="meonow"]:hover .sticker-frame,
+.hero-stickers .hero-sticker[data-hero-mode="meonow"]:focus-visible .sticker-frame {
+  box-shadow:
+    0 4px 10px rgb(0 0 0 / 0.10),
+    0 12px 24px -6px rgb(245 126 32 / 0.34);
 }
 
+.hero-stickers .hero-sticker[data-hero-mode="meonum"]:hover .sticker-frame,
+.hero-stickers .hero-sticker[data-hero-mode="meonum"]:focus-visible .sticker-frame {
+  box-shadow:
+    0 4px 10px rgb(0 0 0 / 0.12),
+    0 12px 24px -6px rgb(21 21 21 / 0.24);
+}
+
+/* Subtle active emphasis (no text label) */
 .hero-sticker.is-active .sticker-frame {
-  opacity: 1;
-  transform: translateY(-4px) rotate(0deg) scale(1.06);
   box-shadow:
-    0 4px 10px rgb(0 0 0 / 0.08),
-    0 14px 28px -6px rgb(27 102 232 / 0.30);
+    0 3px 8px rgb(0 0 0 / 0.09),
+    0 10px 22px -6px rgb(27 102 232 / 0.30);
 }
 
 .hero-sticker[data-hero-mode="meonow"].is-active .sticker-frame {
   box-shadow:
-    0 4px 10px rgb(0 0 0 / 0.08),
-    0 14px 28px -6px rgb(245 126 32 / 0.34);
+    0 3px 8px rgb(0 0 0 / 0.09),
+    0 10px 22px -6px rgb(245 126 32 / 0.34);
 }
 
 .hero-sticker[data-hero-mode="meonum"].is-active .sticker-frame {
   box-shadow:
-    0 4px 10px rgb(0 0 0 / 0.10),
-    0 14px 28px -6px rgb(21 21 21 / 0.24);
+    0 3px 8px rgb(0 0 0 / 0.11),
+    0 10px 22px -6px rgb(21 21 21 / 0.24);
 }
 
 [data-theme="dark"] .hero-sticker[data-hero-mode="meonum"].is-active .sticker-frame {
   box-shadow:
-    0 4px 10px rgb(0 0 0 / 0.42),
-    0 12px 28px -6px rgb(255 255 255 / 0.18);
+    0 3px 10px rgb(0 0 0 / 0.45),
+    0 10px 24px -6px rgb(255 255 255 / 0.20);
 }
 
-.sticker-label {
-  position: relative;
-  font-size: 12px;
-  font-weight: 500;
-  letter-spacing: -0.01em;
-  line-height: 1;
-  padding-bottom: 6px;
-}
-
-.sticker-label::after {
+.hero-sticker::after {
   content: "";
   position: absolute;
   left: 50%;
-  bottom: 0;
+  bottom: -8px;
   width: 4px;
   height: 4px;
   border-radius: 50%;
@@ -1078,17 +1130,19 @@ input[type="checkbox"].mac-switch:checked::after {
   opacity: 0;
   transform: translateX(-50%) scale(0.4);
   transition: opacity 220ms var(--ease-out), transform 240ms var(--ease-out);
+  pointer-events: none;
 }
 
-.hero-sticker[data-hero-mode="meonow"] .sticker-label::after {
+.hero-sticker[data-hero-mode="meonow"]::after {
   background: var(--meon-orange);
 }
 
-.hero-sticker[data-hero-mode="meonum"] .sticker-label::after {
+.hero-sticker[data-hero-mode="meonum"]::after {
   background: var(--ink);
 }
 
-.hero-sticker.is-active .sticker-label::after {
+.hero-stickers:hover .hero-sticker.is-active::after,
+.hero-stickers:has(:focus-visible) .hero-sticker.is-active::after {
   opacity: 1;
   transform: translateX(-50%) scale(1);
 }
@@ -1817,39 +1871,41 @@ section.is-deeplink-target .sticker-mark {
   }
 
   .edge {
-    height: 98px;
+    height: 84px;
   }
 
   .nav-inner {
-    padding-top: 12px;
-    padding-bottom: 12px;
-    gap: 8px;
-  }
-
-  .nav-stickers {
+    padding-top: 14px;
+    padding-bottom: 14px;
     gap: 10px;
   }
 
-  .hero-sticker {
-    gap: 4px;
-    padding: 1px 2px 0;
+  .nav-stickers {
+    padding: 2px 8px 2px 0;
+  }
+
+  .hero-sticker:nth-child(2),
+  .hero-sticker:nth-child(3) {
+    margin-left: -11px;
+  }
+
+  .hero-stickers:hover .hero-sticker:nth-child(2),
+  .hero-stickers:hover .hero-sticker:nth-child(3),
+  .hero-stickers:has(:focus-visible) .hero-sticker:nth-child(2),
+  .hero-stickers:has(:focus-visible) .hero-sticker:nth-child(3) {
+    margin-left: 6px;
   }
 
   .sticker-frame {
-    width: 34px;
-    height: 34px;
+    width: 36px;
+    height: 36px;
     border-radius: 10px;
   }
 
   .sticker-frame img {
-    width: 30px;
-    height: 30px;
+    width: 31px;
+    height: 31px;
     border-radius: 8px;
-  }
-
-  .sticker-label {
-    font-size: 10.5px;
-    padding-bottom: 4px;
   }
 
   .btn--nav-author {
@@ -1858,17 +1914,17 @@ section.is-deeplink-target .sticker-mark {
 
   .btn--nav {
     height: 34px;
-    padding: 0 11px;
-    font-size: 12px;
+    padding: 0 12px;
+    font-size: 12.5px;
   }
 
   .nav-burger {
-    width: 36px;
-    height: 36px;
+    width: 38px;
+    height: 38px;
   }
 
   .hero {
-    padding-top: 112px;
+    padding-top: 98px;
   }
 
   .hero-actions {

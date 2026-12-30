@@ -348,7 +348,7 @@
           setSlide(idx, 'hero-icons');
           const target = document.getElementById(mode);
           if (target) {
-            const top = Math.max(0, Math.round(target.getBoundingClientRect().top + window.scrollY - 104));
+            const top = Math.max(0, Math.round(target.getBoundingClientRect().top + window.scrollY - 92));
             window.scrollTo({ top, behavior: prefersReduced.matches ? 'instant' : 'smooth' });
             if (window.location.hash !== '#' + mode) {
               history.pushState(null, '', '#' + mode);
@@ -519,7 +519,7 @@
   function initDeepLinks() {
     const validTargets = new Set(['meonest', 'meonow', 'meonum', 'architecture', 'questions', 'download']);
     const heroModes = new Set(['meonest', 'meonow', 'meonum']);
-    const navOffset = 104;
+    const navOffset = 92;
     let highlightTimer = null;
     let userScrolled = false;
     let settleObserver = null;
