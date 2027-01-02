@@ -414,3 +414,6 @@ cargo test -p rc-proto -p rc-relay -p rc-watch
 <p align="center">
   <sub>Built by <a href="https://meon.uno">Meon</a> · <a href="https://github.com/heyMeons/Meonest">GitHub</a> · <a href="https://github.com/heyMeons/Meonest/releases/latest">Releases</a></sub>
 </p>
+---
+
+Made by **[Meon (吴迪)](https://meon.uno/)** · [Meon Lab](https://meon.uno/lab/) · [Clients](https://meon.uno/clients/)
